@@ -1,0 +1,13 @@
+Experiment 11: image-grounding collapse
+domains=adaptllm_biomed,adaptllm_food,adaptllm_remote_sensing
+conditions=correct_image,same_domain_counterfactual_image,cross_domain_counterfactual_image,blank_image,gaussian_noise
+nll_rows=5270
+generation_rows=2690
+top_sensitivity_gaps=
+          source_domain   eval_group                         condition  base_mean_delta_nll_vs_correct  finetuned_mean_delta_nll_vs_correct  base_minus_finetuned_sensitivity
+        adaptllm_biomed generic_eval  same_domain_counterfactual_image                        1.057204                             0.742582                          0.314622
+        adaptllm_biomed generic_eval                       blank_image                        0.971143                             0.691236                          0.279907
+        adaptllm_biomed generic_eval                    gaussian_noise                        0.905289                             0.695431                          0.209858
+        adaptllm_biomed generic_eval cross_domain_counterfactual_image                        1.059227                             0.859639                          0.199587
+adaptllm_remote_sensing generic_eval  same_domain_counterfactual_image                        1.087853                             0.904273                          0.183580
+          adaptllm_food generic_eval  same_domain_counterfactual_image                        0.894834                             0.718646                          0.176188

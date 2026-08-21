@@ -1,0 +1,15 @@
+# Extra dependencies to RE-RUN the paper experiments, on top of requirements.txt.
+# The figure-backing CSVs already ship in reproduction/results/, so you only need
+# these if you want to regenerate results from checkpoints.
+-r requirements.txt
+
+hydra-core>=1.3            # exp scripts read OmegaConf / Hydra model & organism configs
+datasets>=4.4              # AdaptLLM dataset loading
+pandas>=2.3                # result aggregation
+matplotlib>=3.10           # figures
+seaborn>=0.13
+
+# MMStar accuracy (Exp 06 / 14) is scored with VLMEvalKit — install separately:
+#     pip install vlmeval
+# Some AdaptLLM checkpoint inference paths in the upstream engine can use vLLM:
+#     pip install "vllm>=0.11"

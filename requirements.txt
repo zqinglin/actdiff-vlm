@@ -1,0 +1,18 @@
+# actdiff — runtime dependencies for the tool (diagnose / measure / repair / train).
+# Verified together on Python 3.11. Install the package itself with `pip install -e .`.
+#
+# !! Version gotcha !!  transformers >= 5.5 needs huggingface_hub >= 1.5.
+# Older huggingface_hub drops `is_offline_mode` and transformers fails to import
+# with:  ImportError: cannot import name 'is_offline_mode' from 'huggingface_hub'
+# If you hit that, run:  pip install -U "huggingface_hub>=1.5"
+
+torch>=2.7                 # tested 2.7.1+cu126
+transformers>=5.5          # tested 5.5.4
+huggingface_hub>=1.5       # REQUIRED by transformers>=5.5 (see note above); tested 1.28.0
+peft>=0.16                 # LoRA finetunes / adapters; tested 0.19.1
+accelerate>=1.11           # device_map="auto" sharded loading; tested 1.13.0
+qwen-vl-utils>=0.0.14      # Qwen2 / Qwen2.5-VL image handling
+omegaconf>=2.3             # engine config objects
+loguru>=0.7
+numpy>=2.0
+Pillow>=10.0

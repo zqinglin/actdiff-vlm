@@ -1,0 +1,7 @@
+family,domain,variant,alpha,layers,benchmark,metric,value
+llama32_11B_Vision_Instruct,__base__,base,nan,"4,9,14,19,24,29,34,39",MMStar,Overall,0.24
+llama32_11B_Vision_Instruct,__base__,base,nan,"4,9,14,19,24,29,34,39",MMStar,coarse perception,0.24
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,0.0,"4,9,14,19,24,29,34,39",MMStar,Overall,0.08
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,0.0,"4,9,14,19,24,29,34,39",MMStar,coarse perception,0.08
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,0.6,"4,9,14,19,24,29,34,39",MMStar,Overall,0.02
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,0.6,"4,9,14,19,24,29,34,39",MMStar,coarse perception,0.02

@@ -1,0 +1,21 @@
+family,domain,variant,alpha,layers,benchmark,metric,value
+llama32_11B_Vision_Instruct,__base__,base,nan,"4,9,14,19,24,29,34,39",MMStar,Overall,0.32666666666666666
+llama32_11B_Vision_Instruct,__base__,base,nan,"4,9,14,19,24,29,34,39",MMStar,coarse perception,0.452
+llama32_11B_Vision_Instruct,__base__,base,nan,"4,9,14,19,24,29,34,39",MMStar,fine-grained perception,0.248
+llama32_11B_Vision_Instruct,__base__,base,nan,"4,9,14,19,24,29,34,39",MMStar,instance reasoning,0.21
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,0.0,"4,9,14,19,24,29,34,39",MMStar,Overall,0.07166666666666667
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,0.0,"4,9,14,19,24,29,34,39",MMStar,coarse perception,0.08
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,0.0,"4,9,14,19,24,29,34,39",MMStar,fine-grained perception,0.076
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,0.0,"4,9,14,19,24,29,34,39",MMStar,instance reasoning,0.04
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,0.3,"4,9,14,19,24,29,34,39",MMStar,Overall,0.07666666666666666
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,0.3,"4,9,14,19,24,29,34,39",MMStar,coarse perception,0.092
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,0.3,"4,9,14,19,24,29,34,39",MMStar,fine-grained perception,0.068
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,0.3,"4,9,14,19,24,29,34,39",MMStar,instance reasoning,0.06
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,0.6,"4,9,14,19,24,29,34,39",MMStar,Overall,0.03833333333333333
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,0.6,"4,9,14,19,24,29,34,39",MMStar,coarse perception,0.04
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,0.6,"4,9,14,19,24,29,34,39",MMStar,fine-grained perception,0.032
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,0.6,"4,9,14,19,24,29,34,39",MMStar,instance reasoning,0.05
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,1.0,"4,9,14,19,24,29,34,39",MMStar,Overall,0.0
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,1.0,"4,9,14,19,24,29,34,39",MMStar,coarse perception,0.0
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,1.0,"4,9,14,19,24,29,34,39",MMStar,fine-grained perception,0.0
+llama32_11B_Vision_Instruct,adaptllm_biomed,matched_trace,1.0,"4,9,14,19,24,29,34,39",MMStar,instance reasoning,0.0

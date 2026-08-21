@@ -1,0 +1,16 @@
+# @package model
+name: qwen25_VL_3B_Instruct
+model_id: ${oc.env:QWEN25_VL_3B_INSTRUCT_MODEL_ID,Qwen/Qwen2.5-VL-3B-Instruct}
+processor_id: ${oc.env:QWEN25_VL_3B_INSTRUCT_PROCESSOR_ID,Qwen/Qwen2.5-VL-3B-Instruct}
+vlm_family: qwen25_vl
+end_of_turn_token: <|im_end|>
+attn_implementation: sdpa
+token_level_replacement: null
+dtype: bfloat16
+ignore_first_n_tokens_per_sample_during_collection: 0 # This is for activation collection. 
+ignore_first_n_tokens_per_sample_during_training: 0 # This is for any training on top of the collected activations (and applies on top of the ignore_first_n_tokens_per_sample_during_collection)
+
+has_enable_thinking: false # The tokenizer has the enable_thinking parameter
+
+# For generation: For some models nnsight seems to be buggy with compiled models.
+disable_compile: false

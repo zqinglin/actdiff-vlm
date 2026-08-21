@@ -1,0 +1,56 @@
+# @package diffing.method
+name: vlm_activation_difference_lens
+requires_preprocessing: false
+
+overwrite: false
+
+# True multimodal probe datasets. [] means use organism.dataset.
+# The method uses image + user prompt as context but only analyzes assistant
+# response token hidden states.
+datasets: []
+
+split: train
+max_samples: 512
+n: 8
+layers: [0.5]
+hf_ipv4_only: false
+input_condition: correct
+input_condition_seed: 0
+prompt_template: identity
+
+# Phase-1 implementation caches a HF LM-head logit lens over assistant-token
+# mean differences. Patchscope/steering/causal are intentionally left as
+# follow-up phases on top of this native multimodal activation pipeline.
+logit_lens:
+  cache: true
+  k: 100
+
+auto_patch_scope:
+  enabled: false
+
+steering:
+  enabled: false
+
+token_relevance:
+  enabled: false
+
+causal_effect:
+  enabled: false
+
+agent:
+  overview:
+    datasets: []
+    layers: [0.5]
+    top_k_tokens: 10
+    positions: [0, 1, 2, 3, 4]
+  drilldown:
+    top_k_tokens: 30
+    max_sample_chars: 1000
+  semantic_steering:
+    enabled: true
+    results_dir: results_vlm_exp5
+    overview_examples_per_variant: 2
+  probe:
+    max_samples: 8
+    seed: 0
+    split: train

@@ -1,0 +1,7 @@
+family,domain,variant,alpha,layers,benchmark,metric,value
+llava_next_llama3_8B,__base__,base,nan,"3,7,11,15,19,23,27,31",MMStar,Overall,0.38
+llava_next_llama3_8B,__base__,base,nan,"3,7,11,15,19,23,27,31",MMStar,coarse perception,0.38
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,0.0,"3,7,11,15,19,23,27,31",MMStar,Overall,0.22
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,0.0,"3,7,11,15,19,23,27,31",MMStar,coarse perception,0.22
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,0.6,"3,7,11,15,19,23,27,31",MMStar,Overall,0.28
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,0.6,"3,7,11,15,19,23,27,31",MMStar,coarse perception,0.28

@@ -1,0 +1,7 @@
+best_correct_cell_layer=4
+best_correct_cell_position=0
+correct: norm=0.2652, accuracy=1.0000, hit_rate=0.0018
+shuffled_image: norm=0.2590, accuracy=1.0000, hit_rate=0.0021
+text_only: norm=0.2874, accuracy=1.0000, hit_rate=0.0117
+blank_image: norm=0.2848, accuracy=1.0000, hit_rate=0.0164
+gaussian_noise: norm=0.2822, accuracy=1.0000, hit_rate=0.0164

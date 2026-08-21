@@ -1,0 +1,29 @@
+domain,trace_source,variant,alpha,layers,benchmark,metric,value
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.0,"4,8,13,17,21,26,30,35",MMStar,Overall,0.3466666666666667
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.0,"4,8,13,17,21,26,30,35",MMStar,coarse perception,0.424
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.0,"4,8,13,17,21,26,30,35",MMStar,fine-grained perception,0.296
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.0,"4,8,13,17,21,26,30,35",MMStar,instance reasoning,0.28
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.2,"4,8,13,17,21,26,30,35",MMStar,Overall,0.3283333333333333
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.2,"4,8,13,17,21,26,30,35",MMStar,coarse perception,0.38
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.2,"4,8,13,17,21,26,30,35",MMStar,fine-grained perception,0.308
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.2,"4,8,13,17,21,26,30,35",MMStar,instance reasoning,0.25
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.4,"4,8,13,17,21,26,30,35",MMStar,Overall,0.29333333333333333
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.4,"4,8,13,17,21,26,30,35",MMStar,coarse perception,0.34
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.4,"4,8,13,17,21,26,30,35",MMStar,fine-grained perception,0.292
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.4,"4,8,13,17,21,26,30,35",MMStar,instance reasoning,0.18
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.6,"4,8,13,17,21,26,30,35",MMStar,Overall,0.17166666666666666
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.6,"4,8,13,17,21,26,30,35",MMStar,coarse perception,0.212
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.6,"4,8,13,17,21,26,30,35",MMStar,fine-grained perception,0.152
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.6,"4,8,13,17,21,26,30,35",MMStar,instance reasoning,0.12
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.8,"4,8,13,17,21,26,30,35",MMStar,Overall,0.07
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.8,"4,8,13,17,21,26,30,35",MMStar,coarse perception,0.108
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.8,"4,8,13,17,21,26,30,35",MMStar,fine-grained perception,0.044
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,0.8,"4,8,13,17,21,26,30,35",MMStar,instance reasoning,0.04
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,1.0,"4,8,13,17,21,26,30,35",MMStar,Overall,0.02
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,1.0,"4,8,13,17,21,26,30,35",MMStar,coarse perception,0.028
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,1.0,"4,8,13,17,21,26,30,35",MMStar,fine-grained perception,0.016
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,1.0,"4,8,13,17,21,26,30,35",MMStar,instance reasoning,0.01
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,1.2,"4,8,13,17,21,26,30,35",MMStar,Overall,0.008333333333333333
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,1.2,"4,8,13,17,21,26,30,35",MMStar,coarse perception,0.016
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,1.2,"4,8,13,17,21,26,30,35",MMStar,fine-grained perception,0.004
+adaptllm_biomed,exp3mm_gaussian,remove_wrong_domain_mean,1.2,"4,8,13,17,21,26,30,35",MMStar,instance reasoning,0.0

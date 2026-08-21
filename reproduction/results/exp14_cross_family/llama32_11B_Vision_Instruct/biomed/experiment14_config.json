@@ -1,0 +1,30 @@
+{
+  "mode": "exp14_crossfam_multilayer",
+  "family": "llama32_11B_Vision_Instruct",
+  "vlm_family": "mllama",
+  "domain": "adaptllm_biomed",
+  "layers": [
+    4,
+    9,
+    14,
+    19,
+    24,
+    29,
+    34,
+    39
+  ],
+  "trace_source": "results_vlm_main_matrix_20260510",
+  "trace_dataset_subdir": "biomed-visual-instructions",
+  "alphas": [
+    0.0,
+    0.3,
+    0.6,
+    1.0
+  ],
+  "benchmarks": [
+    "MMStar"
+  ],
+  "max_items": 600,
+  "hook_path": "model.model.language_model.layers[L]",
+  "include_base": true
+}

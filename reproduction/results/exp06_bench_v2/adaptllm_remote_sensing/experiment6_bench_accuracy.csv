@@ -1,0 +1,85 @@
+domain,trace_source,variant,alpha,anchor_layer,anchor_position,benchmark,metric,value,is_base_reference
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.0,35,0,MMStar,Overall,0.5416666666666666,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.0,35,0,MMStar,coarse perception,0.656,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.0,35,0,MMStar,fine-grained perception,0.476,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.0,35,0,MMStar,instance reasoning,0.42,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.2,35,0,MMStar,Overall,0.54,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.2,35,0,MMStar,coarse perception,0.66,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.2,35,0,MMStar,fine-grained perception,0.464,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.2,35,0,MMStar,instance reasoning,0.43,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.4,35,0,MMStar,Overall,0.54,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.4,35,0,MMStar,coarse perception,0.652,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.4,35,0,MMStar,fine-grained perception,0.468,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.4,35,0,MMStar,instance reasoning,0.44,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.6,35,0,MMStar,Overall,0.5316666666666666,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.6,35,0,MMStar,coarse perception,0.648,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.6,35,0,MMStar,fine-grained perception,0.464,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.6,35,0,MMStar,instance reasoning,0.41,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.8,35,0,MMStar,Overall,0.54,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.8,35,0,MMStar,coarse perception,0.648,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.8,35,0,MMStar,fine-grained perception,0.48,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,0.8,35,0,MMStar,instance reasoning,0.42,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,1.0,35,0,MMStar,Overall,0.5433333333333333,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,1.0,35,0,MMStar,coarse perception,0.652,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,1.0,35,0,MMStar,fine-grained perception,0.484,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,1.0,35,0,MMStar,instance reasoning,0.42,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,1.2,35,0,MMStar,Overall,0.5483333333333333,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,1.2,35,0,MMStar,coarse perception,0.648,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,1.2,35,0,MMStar,fine-grained perception,0.492,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_correct_delta,1.2,35,0,MMStar,instance reasoning,0.44,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.0,35,0,MMStar,Overall,0.5416666666666666,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.0,35,0,MMStar,coarse perception,0.656,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.0,35,0,MMStar,fine-grained perception,0.476,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.0,35,0,MMStar,instance reasoning,0.42,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.2,35,0,MMStar,Overall,0.5416666666666666,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.2,35,0,MMStar,coarse perception,0.668,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.2,35,0,MMStar,fine-grained perception,0.456,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.2,35,0,MMStar,instance reasoning,0.44,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.4,35,0,MMStar,Overall,0.5433333333333333,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.4,35,0,MMStar,coarse perception,0.66,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.4,35,0,MMStar,fine-grained perception,0.468,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.4,35,0,MMStar,instance reasoning,0.44,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.6,35,0,MMStar,Overall,0.5383333333333333,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.6,35,0,MMStar,coarse perception,0.66,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.6,35,0,MMStar,fine-grained perception,0.46,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.6,35,0,MMStar,instance reasoning,0.43,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.8,35,0,MMStar,Overall,0.5416666666666666,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.8,35,0,MMStar,coarse perception,0.664,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.8,35,0,MMStar,fine-grained perception,0.464,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,0.8,35,0,MMStar,instance reasoning,0.43,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,1.0,35,0,MMStar,Overall,0.5416666666666666,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,1.0,35,0,MMStar,coarse perception,0.668,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,1.0,35,0,MMStar,fine-grained perception,0.464,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,1.0,35,0,MMStar,instance reasoning,0.42,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,1.2,35,0,MMStar,Overall,0.5383333333333333,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,1.2,35,0,MMStar,coarse perception,0.672,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,1.2,35,0,MMStar,fine-grained perception,0.46,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_random,1.2,35,0,MMStar,instance reasoning,0.4,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.0,35,0,MMStar,Overall,0.5416666666666666,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.0,35,0,MMStar,coarse perception,0.656,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.0,35,0,MMStar,fine-grained perception,0.476,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.0,35,0,MMStar,instance reasoning,0.42,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.2,35,0,MMStar,Overall,0.5366666666666666,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.2,35,0,MMStar,coarse perception,0.656,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.2,35,0,MMStar,fine-grained perception,0.46,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.2,35,0,MMStar,instance reasoning,0.43,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.4,35,0,MMStar,Overall,0.5433333333333333,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.4,35,0,MMStar,coarse perception,0.668,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.4,35,0,MMStar,fine-grained perception,0.464,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.4,35,0,MMStar,instance reasoning,0.43,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.6,35,0,MMStar,Overall,0.5416666666666666,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.6,35,0,MMStar,coarse perception,0.668,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.6,35,0,MMStar,fine-grained perception,0.46,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.6,35,0,MMStar,instance reasoning,0.43,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.8,35,0,MMStar,Overall,0.5433333333333333,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.8,35,0,MMStar,coarse perception,0.668,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.8,35,0,MMStar,fine-grained perception,0.464,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,0.8,35,0,MMStar,instance reasoning,0.43,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,1.0,35,0,MMStar,Overall,0.5416666666666666,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,1.0,35,0,MMStar,coarse perception,0.672,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,1.0,35,0,MMStar,fine-grained perception,0.456,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,1.0,35,0,MMStar,instance reasoning,0.43,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,1.2,35,0,MMStar,Overall,0.55,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,1.2,35,0,MMStar,coarse perception,0.676,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,1.2,35,0,MMStar,fine-grained perception,0.468,False
+adaptllm_remote_sensing,exp3mm_gaussian,remove_wrong_domain_mean,1.2,35,0,MMStar,instance reasoning,0.44,False

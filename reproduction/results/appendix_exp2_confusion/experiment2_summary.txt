@@ -1,0 +1,5 @@
+num_seeds=4
+best_cell_layer=4
+best_cell_position=0
+best_cell_accuracy=1.0000
+ensemble_accuracy=1.0000

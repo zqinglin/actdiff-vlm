@@ -1,0 +1,39 @@
+{
+  "base_model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "model_name": "qwen25_VL_3B_Instruct",
+  "domains": [
+    "adaptllm_biomed"
+  ],
+  "benchmarks": [
+    "MMStar"
+  ],
+  "variants": [
+    "remove_correct_delta",
+    "remove_random",
+    "remove_wrong_domain_mean"
+  ],
+  "alphas": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2
+  ],
+  "trace_source": "exp3mm_gaussian",
+  "input_agnostic_condition": "gaussian_noise",
+  "smoke": false,
+  "smoke_limit": 600,
+  "default_alpha_sweep": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2
+  ],
+  "position_convention": "prefill: last prompt position (assistant boundary); decode (seq_len==1): the single generated token",
+  "hook_module_path": "model.model.language_model.layers[anchor_layer]"
+}

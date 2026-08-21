@@ -1,0 +1,13 @@
+# @package model
+name: llava_next_llama3_8B
+model_id: ${oc.env:LLAVA_NEXT_LLAMA3_8B_MODEL_ID,Lin-Chen/open-llava-next-llama3-8b}
+processor_id: ${oc.env:LLAVA_NEXT_LLAMA3_8B_PROCESSOR_ID,Lin-Chen/open-llava-next-llama3-8b}
+vlm_family: llava_next
+end_of_turn_token: <|eot_id|>
+attn_implementation: sdpa
+token_level_replacement: null
+dtype: bfloat16
+ignore_first_n_tokens_per_sample_during_collection: 0
+ignore_first_n_tokens_per_sample_during_training: 0
+has_enable_thinking: false
+disable_compile: false

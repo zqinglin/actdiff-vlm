@@ -1,0 +1,21 @@
+family,domain,variant,alpha,layers,benchmark,metric,value
+llava_next_llama3_8B,__base__,base,nan,"3,7,11,15,19,23,27,31",MMStar,Overall,0.535
+llava_next_llama3_8B,__base__,base,nan,"3,7,11,15,19,23,27,31",MMStar,coarse perception,0.652
+llava_next_llama3_8B,__base__,base,nan,"3,7,11,15,19,23,27,31",MMStar,fine-grained perception,0.464
+llava_next_llama3_8B,__base__,base,nan,"3,7,11,15,19,23,27,31",MMStar,instance reasoning,0.42
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,0.0,"3,7,11,15,19,23,27,31",MMStar,Overall,0.38666666666666666
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,0.0,"3,7,11,15,19,23,27,31",MMStar,coarse perception,0.488
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,0.0,"3,7,11,15,19,23,27,31",MMStar,fine-grained perception,0.324
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,0.0,"3,7,11,15,19,23,27,31",MMStar,instance reasoning,0.29
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,0.3,"3,7,11,15,19,23,27,31",MMStar,Overall,0.44166666666666665
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,0.3,"3,7,11,15,19,23,27,31",MMStar,coarse perception,0.568
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,0.3,"3,7,11,15,19,23,27,31",MMStar,fine-grained perception,0.364
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,0.3,"3,7,11,15,19,23,27,31",MMStar,instance reasoning,0.32
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,0.6,"3,7,11,15,19,23,27,31",MMStar,Overall,0.455
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,0.6,"3,7,11,15,19,23,27,31",MMStar,coarse perception,0.568
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,0.6,"3,7,11,15,19,23,27,31",MMStar,fine-grained perception,0.396
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,0.6,"3,7,11,15,19,23,27,31",MMStar,instance reasoning,0.32
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,1.0,"3,7,11,15,19,23,27,31",MMStar,Overall,0.41
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,1.0,"3,7,11,15,19,23,27,31",MMStar,coarse perception,0.468
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,1.0,"3,7,11,15,19,23,27,31",MMStar,fine-grained perception,0.392
+llava_next_llama3_8B,adaptllm_biomed,matched_trace,1.0,"3,7,11,15,19,23,27,31",MMStar,instance reasoning,0.31

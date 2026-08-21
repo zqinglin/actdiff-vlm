@@ -1,0 +1,28 @@
+{
+  "mode": "exp14_crossfam_multilayer",
+  "family": "llava_next_llama3_8B",
+  "vlm_family": "llava_next",
+  "domain": "adaptllm_biomed",
+  "layers": [
+    3,
+    7,
+    11,
+    15,
+    19,
+    23,
+    27,
+    31
+  ],
+  "trace_source": "results_vlm_main_matrix_20260510",
+  "trace_dataset_subdir": "biomed-visual-instructions",
+  "alphas": [
+    0.0,
+    0.6
+  ],
+  "benchmarks": [
+    "MMStar"
+  ],
+  "max_items": 50,
+  "hook_path": "model.model.language_model.layers[L]",
+  "include_base": true
+}

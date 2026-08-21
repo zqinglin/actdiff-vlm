@@ -1,0 +1,21 @@
+condition,condition_label,domain,domain_label,avg_normalized_diff_norm,domain_readout_accuracy,avg_positive_hit_rate
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,0.3192839885609567,1.0,0.00078125
+correct,Correct Image + Text,adaptllm_food,Food,0.2563644175962901,1.0,0.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,0.22003536128607573,1.0,0.004687500000000001
+correct,Correct Image + Text,__average__,Average,0.2652279224811076,1.0,0.0018229166666666665
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,0.30202834789977323,1.0,0.00078125
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,0.2562241884650736,1.0,0.0
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,0.21871967914603013,1.0,0.0054687500000000005
+shuffled_image,Shuffled Image + Text,__average__,Average,0.25899073850362575,1.0,0.0020833333333333333
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,0.3278749682990828,1.0,0.00078125
+text_only,Text-only,adaptllm_food,Food,0.27288847285383566,1.0,0.0
+text_only,Text-only,adaptllm_biomed,Biomed,0.26141403177024836,1.0,0.034374999999999996
+text_only,Text-only,__average__,Average,0.2873924909743889,1.0,0.01171875
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,0.3301273817616969,1.0,0.0015625
+blank_image,Blank Image,adaptllm_food,Food,0.2692985350631158,1.0,0.0
+blank_image,Blank Image,adaptllm_biomed,Biomed,0.2550371479837957,1.0,0.04765625
+blank_image,Blank Image,__average__,Average,0.2848210216028696,1.0,0.01640625
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,0.3334926886653294,1.0,0.00078125
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,0.26370031515647957,1.0,0.0
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,0.24929288682272796,1.0,0.0484375
+gaussian_noise,Gaussian Noise,__average__,Average,0.28216196354817896,1.0,0.01640625

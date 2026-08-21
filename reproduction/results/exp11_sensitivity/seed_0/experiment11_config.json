@@ -1,0 +1,19 @@
+{
+  "domains": [
+    "adaptllm_biomed",
+    "adaptllm_food",
+    "adaptllm_remote_sensing"
+  ],
+  "domain_eval_samples": 96,
+  "generic_eval_samples": 96,
+  "generation_samples": 96,
+  "conditions": [
+    "correct_image",
+    "same_domain_counterfactual_image",
+    "cross_domain_counterfactual_image",
+    "blank_image",
+    "gaussian_noise"
+  ],
+  "model_name": "qwen25_VL_3B_Instruct",
+  "seed": 0
+}

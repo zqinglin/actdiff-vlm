@@ -1,0 +1,42 @@
+Cross-family Exp11 NLL probe aggregate summary
+families=['llama32_11B_Vision_Instruct', 'llava_next_llama3_8B']
+domains=['adaptllm_biomed', 'adaptllm_food', 'adaptllm_remote_sensing']
+seeds=[0, 1, 2]
+
+--- generic_eval base-FT sensitivity gap (mean over seeds) ---
+family                                                     llama32_11B_Vision_Instruct  llava_next_llama3_8B  qwen25_VL_3B_Instruct
+source_domain           condition                                                                                                  
+adaptllm_biomed         blank_image                                             -0.006                -0.008                 +0.274
+                        correct_image                                           +0.000                +0.000                 +0.000
+                        cross_domain_counterfactual_image                       -0.015                -0.048                 +0.205
+                        gaussian_noise                                          -0.018                -0.021                 +0.205
+                        same_domain_counterfactual_image                        +0.006                -0.015                 +0.323
+adaptllm_food           blank_image                                             +0.003                -0.006                 +0.127
+                        correct_image                                           +0.000                +0.000                 +0.000
+                        cross_domain_counterfactual_image                       +0.002                -0.017                 +0.138
+                        gaussian_noise                                          +0.003                -0.008                 +0.094
+                        same_domain_counterfactual_image                        +0.012                -0.003                 +0.156
+adaptllm_remote_sensing blank_image                                             +0.005                -0.004                 +0.155
+                        correct_image                                           +0.000                +0.000                 +0.000
+                        cross_domain_counterfactual_image                       +0.006                -0.010                 +0.100
+                        gaussian_noise                                          -0.001                -0.008                 +0.082
+                        same_domain_counterfactual_image                        +0.011                -0.002                 +0.170
+
+--- domain_eval base-FT sensitivity gap ---
+family                                                     llama32_11B_Vision_Instruct  llava_next_llama3_8B  qwen25_VL_3B_Instruct
+source_domain           condition                                                                                                  
+adaptllm_biomed         blank_image                                             +0.061                -0.078                 +0.020
+                        correct_image                                           +0.000                +0.000                 +0.000
+                        cross_domain_counterfactual_image                       +0.051                -0.140                 -0.023
+                        gaussian_noise                                          +0.018                -0.123                 -0.016
+                        same_domain_counterfactual_image                        -0.009                -0.167                 -0.094
+adaptllm_food           blank_image                                             -0.004                -0.056                 +0.007
+                        correct_image                                           +0.000                +0.000                 +0.000
+                        cross_domain_counterfactual_image                       +0.004                -0.070                 -0.036
+                        gaussian_noise                                          -0.011                -0.056                 -0.003
+                        same_domain_counterfactual_image                        -0.022                -0.087                 -0.052
+adaptllm_remote_sensing blank_image                                             -0.203                -0.184                 +0.162
+                        correct_image                                           +0.000                +0.000                 +0.000
+                        cross_domain_counterfactual_image                       -0.003                -0.307                 +0.096
+                        gaussian_noise                                          -0.283                -0.215                 -0.088
+                        same_domain_counterfactual_image                        -0.220                -0.464                 -0.264

@@ -1,0 +1,961 @@
+condition,condition_label,domain,domain_label,layer,position,normalized_diff_norm,pred_domain,correct,positive_hit_rate,score_adaptllm_remote_sensing,score_adaptllm_food,score_adaptllm_biomed
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,4,0,0.20900138508811172,adaptllm_remote_sensing,1,0.05,1.0,0.03513241186738014,0.12945808470249176
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,4,1,0.17957159048719074,adaptllm_remote_sensing,1,0.0,1.0,0.08393692225217819,0.17679716646671295
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,4,2,0.17747763948697262,adaptllm_remote_sensing,1,0.0,1.0,-0.010791506618261337,0.14472246170043945
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,4,3,0.17551830286744755,adaptllm_remote_sensing,1,0.0,0.9999997615814209,-0.04998067393898964,0.13631249964237213
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,4,4,0.19420889988170703,adaptllm_remote_sensing,1,0.0,0.9999999403953552,-0.047144778072834015,0.15563823282718658
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,4,5,0.16297092980456954,adaptllm_remote_sensing,1,0.0,1.0,-0.06562159210443497,0.11608488112688065
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,4,6,0.15942475754936705,adaptllm_remote_sensing,1,0.0,0.9999998807907104,-0.043005168437957764,0.10827092081308365
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,4,7,0.14531920203980164,adaptllm_remote_sensing,1,0.0,1.0,-0.01945757307112217,0.10091526806354523
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,8,0,0.2864708453110376,adaptllm_remote_sensing,1,0.0,0.9999998211860657,0.01988660730421543,0.17274802923202515
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,8,1,0.23736344368849707,adaptllm_remote_sensing,1,0.0,1.0,0.10215899348258972,0.19005289673805237
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,8,2,0.2664879546893789,adaptllm_remote_sensing,1,0.0,0.9999999403953552,0.1073366105556488,0.06258897483348846
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,8,3,0.22100563981989457,adaptllm_remote_sensing,1,0.0,1.0000001192092896,-0.008518743328750134,0.14566761255264282
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,8,4,0.25716523525312235,adaptllm_remote_sensing,1,0.0,0.9999999403953552,-0.06323029845952988,0.14034897089004517
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,8,5,0.2269295315652374,adaptllm_remote_sensing,1,0.0,1.0000001192092896,-0.047761593014001846,0.13487468659877777
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,8,6,0.200766466110318,adaptllm_remote_sensing,1,0.0,0.9999998807907104,-0.07483766973018646,0.14362026751041412
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,8,7,0.18348838665545347,adaptllm_remote_sensing,1,0.0,1.0000001192092896,-0.06996933370828629,0.1217009574174881
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,13,0,0.36130133630559047,adaptllm_remote_sensing,1,0.0,1.0000001192092896,0.1118011623620987,0.12494063377380371
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,13,1,0.3731540057612892,adaptllm_remote_sensing,1,0.0,1.0,0.13171006739139557,0.04107579588890076
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,13,2,0.347869874186312,adaptllm_remote_sensing,1,0.0,1.0,0.12352730333805084,0.07034921646118164
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,13,3,0.34608881745835635,adaptllm_remote_sensing,1,0.0,1.0000001192092896,0.04343749210238457,0.10818064212799072
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,13,4,0.3219902472079933,adaptllm_remote_sensing,1,0.0,1.0,0.03174284100532532,0.19560913741588593
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,13,5,0.30609837110294036,adaptllm_remote_sensing,1,0.0,1.0,0.03194623813033104,0.18942494690418243
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,13,6,0.2929670622068455,adaptllm_remote_sensing,1,0.0,1.000000238418579,0.02877630852162838,0.1800340712070465
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,13,7,0.28213014313859,adaptllm_remote_sensing,1,0.0,1.000000238418579,0.010628405958414078,0.1359999179840088
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,17,0,0.36235762988672066,adaptllm_remote_sensing,1,0.0,0.9999998807907104,0.18784397840499878,0.160045325756073
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,17,1,0.3464100285986421,adaptllm_remote_sensing,1,0.0,1.0000001192092896,0.36006271839141846,0.21106603741645813
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,17,2,0.3428591784192306,adaptllm_remote_sensing,1,0.0,0.9999998807907104,0.3001496493816376,0.2580457925796509
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,17,3,0.3093200163771622,adaptllm_remote_sensing,1,0.0,1.0000001192092896,0.24848678708076477,0.27479201555252075
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,17,4,0.29871755186912063,adaptllm_remote_sensing,1,0.0,0.9999998807907104,0.2003903090953827,0.298937052488327
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,17,5,0.2940913141307839,adaptllm_remote_sensing,1,0.0,0.9999998211860657,0.18192194402217865,0.28206971287727356
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,17,6,0.2768177194955524,adaptllm_remote_sensing,1,0.0,1.0000001192092896,0.22021234035491943,0.28586557507514954
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,17,7,0.2556450227344341,adaptllm_remote_sensing,1,0.0,1.0,0.2248353362083435,0.2642044425010681
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,21,0,0.38335138579848416,adaptllm_remote_sensing,1,0.0,0.9999997615814209,0.20561569929122925,0.19483348727226257
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,21,1,0.3358344405327163,adaptllm_remote_sensing,1,0.0,1.0,0.2936929166316986,0.19220909476280212
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,21,2,0.3312471227313871,adaptllm_remote_sensing,1,0.0,1.0000001192092896,0.2679666578769684,0.20951984822750092
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,21,3,0.308809403339668,adaptllm_remote_sensing,1,0.0,1.0,0.2553122639656067,0.27032703161239624
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,21,4,0.29803974637312886,adaptllm_remote_sensing,1,0.0,0.9999999403953552,0.20445063710212708,0.2864771783351898
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,21,5,0.28231819290105664,adaptllm_remote_sensing,1,0.0,0.9999998807907104,0.1996135264635086,0.28250056505203247
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,21,6,0.26195223560152797,adaptllm_remote_sensing,1,0.0,1.000000238418579,0.2214294970035553,0.29587286710739136
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,21,7,0.25048225864621837,adaptllm_remote_sensing,1,0.0,0.9999999403953552,0.2293672263622284,0.2806393504142761
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,26,0,0.379794316637757,adaptllm_remote_sensing,1,0.0,0.9999998807907104,0.29881933331489563,0.11074002832174301
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,26,1,0.3473988060697638,adaptllm_remote_sensing,1,0.0,1.0000001192092896,0.31500309705734253,0.1796136200428009
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,26,2,0.34106930493203763,adaptllm_remote_sensing,1,0.0,1.0000001192092896,0.34062856435775757,0.1436779797077179
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,26,3,0.34479952519877854,adaptllm_remote_sensing,1,0.0,1.0,0.29126453399658203,0.20373797416687012
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,26,4,0.3378170375607887,adaptllm_remote_sensing,1,0.0,0.9999998807907104,0.23823118209838867,0.19593632221221924
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,26,5,0.31987351323158353,adaptllm_remote_sensing,1,0.0,0.9999999403953552,0.2867998480796814,0.191686749458313
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,26,6,0.30526147147769805,adaptllm_remote_sensing,1,0.0,1.0,0.324142724275589,0.19438977539539337
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,26,7,0.3076830926581324,adaptllm_remote_sensing,1,0.0,1.0000003576278687,0.37250852584838867,0.17134536802768707
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,30,0,0.4626887705670614,adaptllm_remote_sensing,1,0.0,0.9999999403953552,0.4000099301338196,0.023354509845376015
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,30,1,0.4361731020347387,adaptllm_remote_sensing,1,0.0,1.0,0.4507331848144531,0.0774933397769928
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,30,2,0.44501033781161353,adaptllm_remote_sensing,1,0.0,0.9999999403953552,0.40086016058921814,0.18473407626152039
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,30,3,0.43933462286475466,adaptllm_remote_sensing,1,0.0,0.9999998211860657,0.35949501395225525,0.2548995912075043
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,30,4,0.46411844843442207,adaptllm_remote_sensing,1,0.0,0.9999998807907104,0.30311140418052673,0.2535962462425232
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,30,5,0.44433473183532074,adaptllm_remote_sensing,1,0.0,1.0,0.36626893281936646,0.2003261148929596
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,30,6,0.4141665430545235,adaptllm_remote_sensing,1,0.0,1.0000001192092896,0.45579099655151367,0.17435041069984436
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,30,7,0.39425639352687264,adaptllm_remote_sensing,1,0.0,1.0,0.539918065071106,0.1553080677986145
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,35,0,0.4480807397846547,adaptllm_remote_sensing,1,0.0,0.9999999403953552,0.0785655528306961,0.190760537981987
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,35,1,0.40543569909800004,adaptllm_remote_sensing,1,0.0,1.0,0.25585898756980896,0.0845426619052887
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,35,2,0.41045575446755644,adaptllm_remote_sensing,1,0.0,0.9999997615814209,0.1892654448747635,0.10861580818891525
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,35,3,0.42482080321281745,adaptllm_remote_sensing,1,0.0,0.9999998807907104,0.2632133960723877,0.0826469212770462
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,35,4,0.40977954156637536,adaptllm_remote_sensing,1,0.0,1.000000238418579,0.19818569719791412,0.08129940181970596
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,35,5,0.4461728608516346,adaptllm_remote_sensing,1,0.0,1.0000001192092896,0.2800081968307495,-0.015908777713775635
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,35,6,0.42625827554121964,adaptllm_remote_sensing,1,0.0,0.9999999403953552,0.2886641025543213,0.00903802365064621
+correct,Correct Image + Text,adaptllm_remote_sensing,Remote Sensing,35,7,0.42636826038126446,adaptllm_remote_sensing,1,0.0,1.0,0.39630329608917236,0.024838728830218315
+correct,Correct Image + Text,adaptllm_food,Food,4,0,0.23347754904385673,adaptllm_food,1,0.0,0.03513241186738014,1.0000001192092896,0.25178179144859314
+correct,Correct Image + Text,adaptllm_food,Food,4,1,0.18710723622863012,adaptllm_food,1,0.0,0.08393692225217819,1.0,0.21620824933052063
+correct,Correct Image + Text,adaptllm_food,Food,4,2,0.17684433424906967,adaptllm_food,1,0.0,-0.010791506618261337,0.9999997019767761,0.19986052811145782
+correct,Correct Image + Text,adaptllm_food,Food,4,3,0.16011018581376252,adaptllm_food,1,0.0,-0.04998067393898964,1.0,0.19676771759986877
+correct,Correct Image + Text,adaptllm_food,Food,4,4,0.15363599133575617,adaptllm_food,1,0.0,-0.047144778072834015,1.0,0.22271686792373657
+correct,Correct Image + Text,adaptllm_food,Food,4,5,0.1467668552465922,adaptllm_food,1,0.0,-0.06562159210443497,0.9999998807907104,0.23308849334716797
+correct,Correct Image + Text,adaptllm_food,Food,4,6,0.14359231652909651,adaptllm_food,1,0.0,-0.043005168437957764,0.9999998807907104,0.23736077547073364
+correct,Correct Image + Text,adaptllm_food,Food,4,7,0.14117496031166674,adaptllm_food,1,0.0,-0.01945757307112217,1.000000238418579,0.24687537550926208
+correct,Correct Image + Text,adaptllm_food,Food,8,0,0.22218243273894597,adaptllm_food,1,0.0,0.01988660730421543,1.000000238418579,0.12148024886846542
+correct,Correct Image + Text,adaptllm_food,Food,8,1,0.18673133560308697,adaptllm_food,1,0.0,0.10215899348258972,1.0,0.12706412374973297
+correct,Correct Image + Text,adaptllm_food,Food,8,2,0.17343187252014572,adaptllm_food,1,0.0,0.1073366105556488,1.0,0.11266512423753738
+correct,Correct Image + Text,adaptllm_food,Food,8,3,0.14979247689855524,adaptllm_food,1,0.0,-0.008518743328750134,1.0000001192092896,0.08368922770023346
+correct,Correct Image + Text,adaptllm_food,Food,8,4,0.14020741808579174,adaptllm_food,1,0.0,-0.06323029845952988,1.0000001192092896,0.12865233421325684
+correct,Correct Image + Text,adaptllm_food,Food,8,5,0.13779037975473135,adaptllm_food,1,0.0,-0.047761593014001846,0.9999999403953552,0.16393941640853882
+correct,Correct Image + Text,adaptllm_food,Food,8,6,0.13855078741615823,adaptllm_food,1,0.0,-0.07483766973018646,0.9999998211860657,0.1758882999420166
+correct,Correct Image + Text,adaptllm_food,Food,8,7,0.13859189396162722,adaptllm_food,1,0.0,-0.06996933370828629,1.0,0.16929784417152405
+correct,Correct Image + Text,adaptllm_food,Food,13,0,0.24940555473599602,adaptllm_food,1,0.0,0.1118011623620987,0.9999999403953552,0.3018546402454376
+correct,Correct Image + Text,adaptllm_food,Food,13,1,0.22818866701227167,adaptllm_food,1,0.0,0.13171006739139557,0.9999998211860657,0.20716020464897156
+correct,Correct Image + Text,adaptllm_food,Food,13,2,0.2013288562932447,adaptllm_food,1,0.0,0.12352730333805084,0.9999999403953552,0.28918153047561646
+correct,Correct Image + Text,adaptllm_food,Food,13,3,0.19074612352292278,adaptllm_food,1,0.0,0.04343749210238457,1.0000003576278687,0.2600567638874054
+correct,Correct Image + Text,adaptllm_food,Food,13,4,0.18474180172632035,adaptllm_food,1,0.0,0.03174284100532532,1.0,0.28273263573646545
+correct,Correct Image + Text,adaptllm_food,Food,13,5,0.1802936526189633,adaptllm_food,1,0.0,0.03194623813033104,0.9999998807907104,0.2784440815448761
+correct,Correct Image + Text,adaptllm_food,Food,13,6,0.1792369891585021,adaptllm_food,1,0.0,0.02877630852162838,0.9999999403953552,0.29528871178627014
+correct,Correct Image + Text,adaptllm_food,Food,13,7,0.1799046188139029,adaptllm_food,1,0.0,0.010628405958414078,0.9999998211860657,0.29330557584762573
+correct,Correct Image + Text,adaptllm_food,Food,17,0,0.27807290579349353,adaptllm_food,1,0.0,0.18784397840499878,1.0000001192092896,0.2832839787006378
+correct,Correct Image + Text,adaptllm_food,Food,17,1,0.268360597872609,adaptllm_food,1,0.0,0.36006271839141846,0.9999999403953552,0.26282599568367004
+correct,Correct Image + Text,adaptllm_food,Food,17,2,0.24210790412851516,adaptllm_food,1,0.0,0.3001496493816376,0.9999997615814209,0.36731043457984924
+correct,Correct Image + Text,adaptllm_food,Food,17,3,0.22099968271282308,adaptllm_food,1,0.0,0.24848678708076477,1.0000001192092896,0.3460783064365387
+correct,Correct Image + Text,adaptllm_food,Food,17,4,0.20560607036260073,adaptllm_food,1,0.0,0.2003903090953827,0.9999998807907104,0.365104079246521
+correct,Correct Image + Text,adaptllm_food,Food,17,5,0.20062038306953672,adaptllm_food,1,0.0,0.18192194402217865,0.9999998807907104,0.3544520139694214
+correct,Correct Image + Text,adaptllm_food,Food,17,6,0.19936679025487167,adaptllm_food,1,0.0,0.22021234035491943,1.0,0.36773502826690674
+correct,Correct Image + Text,adaptllm_food,Food,17,7,0.19902374271137224,adaptllm_food,1,0.0,0.2248353362083435,1.000000238418579,0.3613954782485962
+correct,Correct Image + Text,adaptllm_food,Food,21,0,0.3729714451541772,adaptllm_food,1,0.0,0.20561569929122925,0.9999999403953552,0.18275953829288483
+correct,Correct Image + Text,adaptllm_food,Food,21,1,0.33799670155880396,adaptllm_food,1,0.0,0.2936929166316986,1.0,0.2317102998495102
+correct,Correct Image + Text,adaptllm_food,Food,21,2,0.28987711283801193,adaptllm_food,1,0.0,0.2679666578769684,1.000000238418579,0.29096511006355286
+correct,Correct Image + Text,adaptllm_food,Food,21,3,0.2477945917374653,adaptllm_food,1,0.0,0.2553122639656067,1.0,0.30694150924682617
+correct,Correct Image + Text,adaptllm_food,Food,21,4,0.22407950078678093,adaptllm_food,1,0.0,0.20445063710212708,0.9999998807907104,0.34961509704589844
+correct,Correct Image + Text,adaptllm_food,Food,21,5,0.2135687289914315,adaptllm_food,1,0.0,0.1996135264635086,0.9999997615814209,0.3567768335342407
+correct,Correct Image + Text,adaptllm_food,Food,21,6,0.21286419288442843,adaptllm_food,1,0.0,0.2214294970035553,1.0,0.3665147125720978
+correct,Correct Image + Text,adaptllm_food,Food,21,7,0.21631009899146572,adaptllm_food,1,0.0,0.2293672263622284,0.9999997019767761,0.35113614797592163
+correct,Correct Image + Text,adaptllm_food,Food,26,0,0.4282857680195242,adaptllm_food,1,0.0,0.29881933331489563,1.0,0.11701507866382599
+correct,Correct Image + Text,adaptllm_food,Food,26,1,0.43066385218358455,adaptllm_food,1,0.0,0.31500309705734253,1.0000001192092896,0.195340096950531
+correct,Correct Image + Text,adaptllm_food,Food,26,2,0.33761958367656425,adaptllm_food,1,0.0,0.34062856435775757,1.0,0.2329975962638855
+correct,Correct Image + Text,adaptllm_food,Food,26,3,0.26097038423921953,adaptllm_food,1,0.0,0.29126453399658203,1.0000001192092896,0.3027222752571106
+correct,Correct Image + Text,adaptllm_food,Food,26,4,0.23105203602759394,adaptllm_food,1,0.0,0.23823118209838867,0.9999997615814209,0.33639007806777954
+correct,Correct Image + Text,adaptllm_food,Food,26,5,0.22190167549473425,adaptllm_food,1,0.0,0.2867998480796814,0.9999998211860657,0.32911768555641174
+correct,Correct Image + Text,adaptllm_food,Food,26,6,0.23152889933125792,adaptllm_food,1,0.0,0.324142724275589,1.0000001192092896,0.28426870703697205
+correct,Correct Image + Text,adaptllm_food,Food,26,7,0.2516639308657565,adaptllm_food,1,0.0,0.37250852584838867,1.0,0.21404364705085754
+correct,Correct Image + Text,adaptllm_food,Food,30,0,0.39737044969650986,adaptllm_food,1,0.0,0.4000099301338196,1.0,0.1883954554796219
+correct,Correct Image + Text,adaptllm_food,Food,30,1,0.3945242806432717,adaptllm_food,1,0.0,0.4507331848144531,0.9999999403953552,0.24423876404762268
+correct,Correct Image + Text,adaptllm_food,Food,30,2,0.273413257138355,adaptllm_food,1,0.0,0.40086016058921814,1.0000001192092896,0.3259628713130951
+correct,Correct Image + Text,adaptllm_food,Food,30,3,0.23227022885768742,adaptllm_food,1,0.0,0.35949501395225525,1.000000238418579,0.3869920074939728
+correct,Correct Image + Text,adaptllm_food,Food,30,4,0.20729694982385977,adaptllm_food,1,0.0,0.30311140418052673,1.000000238418579,0.3573704957962036
+correct,Correct Image + Text,adaptllm_food,Food,30,5,0.21110298029367738,adaptllm_food,1,0.0,0.36626893281936646,1.0,0.3359763026237488
+correct,Correct Image + Text,adaptllm_food,Food,30,6,0.2247697785876083,adaptllm_food,1,0.0,0.45579099655151367,1.0,0.27357253432273865
+correct,Correct Image + Text,adaptllm_food,Food,30,7,0.26103705383781034,adaptllm_food,1,0.0,0.539918065071106,1.0,0.20842374861240387
+correct,Correct Image + Text,adaptllm_food,Food,35,0,0.569775160940751,adaptllm_food,1,0.0,0.0785655528306961,0.9999998807907104,0.17094241082668304
+correct,Correct Image + Text,adaptllm_food,Food,35,1,0.5723206439983531,adaptllm_food,1,0.0,0.25585898756980896,1.0000001192092896,0.04481400549411774
+correct,Correct Image + Text,adaptllm_food,Food,35,2,0.5147602288216575,adaptllm_food,1,0.0,0.1892654448747635,0.9999998807907104,0.21603535115718842
+correct,Correct Image + Text,adaptllm_food,Food,35,3,0.42780193674159284,adaptllm_food,1,0.0,0.2632133960723877,1.0000001192092896,0.28428247570991516
+correct,Correct Image + Text,adaptllm_food,Food,35,4,0.41068501398470836,adaptllm_food,1,0.0,0.19818569719791412,1.000000238418579,0.2447069138288498
+correct,Correct Image + Text,adaptllm_food,Food,35,5,0.36932773994461027,adaptllm_food,1,0.0,0.2800081968307495,1.0000001192092896,0.23276254534721375
+correct,Correct Image + Text,adaptllm_food,Food,35,6,0.3746185013059129,adaptllm_food,1,0.0,0.2886641025543213,0.9999999403953552,0.23605945706367493
+correct,Correct Image + Text,adaptllm_food,Food,35,7,0.4191076522399826,adaptllm_food,1,0.0,0.39630329608917236,1.0000001192092896,0.19494757056236267
+correct,Correct Image + Text,adaptllm_biomed,Biomed,4,0,0.18849701864371224,adaptllm_biomed,1,0.0,0.12945808470249176,0.25178179144859314,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,4,1,0.17431339038198923,adaptllm_biomed,1,0.0,0.17679716646671295,0.21620824933052063,1.000000238418579
+correct,Correct Image + Text,adaptllm_biomed,Biomed,4,2,0.1588523380319522,adaptllm_biomed,1,0.15,0.14472246170043945,0.19986052811145782,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,4,3,0.14883890472626649,adaptllm_biomed,1,0.0,0.13631249964237213,0.19676771759986877,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,4,4,0.1290752797292245,adaptllm_biomed,1,0.0,0.15563823282718658,0.22271686792373657,0.9999998807907104
+correct,Correct Image + Text,adaptllm_biomed,Biomed,4,5,0.12087735327775431,adaptllm_biomed,1,0.0,0.11608488112688065,0.23308849334716797,1.0000001192092896
+correct,Correct Image + Text,adaptllm_biomed,Biomed,4,6,0.11865631170658172,adaptllm_biomed,1,0.0,0.10827092081308365,0.23736077547073364,1.0000001192092896
+correct,Correct Image + Text,adaptllm_biomed,Biomed,4,7,0.11851986465282868,adaptllm_biomed,1,0.0,0.10091526806354523,0.24687537550926208,1.0000001192092896
+correct,Correct Image + Text,adaptllm_biomed,Biomed,8,0,0.20615225296122272,adaptllm_biomed,1,0.0,0.17274802923202515,0.12148024886846542,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,8,1,0.20986458442963155,adaptllm_biomed,1,0.0,0.19005289673805237,0.12706412374973297,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,8,2,0.20733005981011668,adaptllm_biomed,1,0.05,0.06258897483348846,0.11266512423753738,0.9999998211860657
+correct,Correct Image + Text,adaptllm_biomed,Biomed,8,3,0.17882624187438453,adaptllm_biomed,1,0.1,0.14566761255264282,0.08368922770023346,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,8,4,0.13904942631705608,adaptllm_biomed,1,0.0,0.14034897089004517,0.12865233421325684,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,8,5,0.12266280269482853,adaptllm_biomed,1,0.0,0.13487468659877777,0.16393941640853882,1.0000001192092896
+correct,Correct Image + Text,adaptllm_biomed,Biomed,8,6,0.11844334466077405,adaptllm_biomed,1,0.0,0.14362026751041412,0.1758882999420166,0.9999999403953552
+correct,Correct Image + Text,adaptllm_biomed,Biomed,8,7,0.11924114570717198,adaptllm_biomed,1,0.0,0.1217009574174881,0.16929784417152405,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,13,0,0.22477794818869057,adaptllm_biomed,1,0.0,0.12494063377380371,0.3018546402454376,0.9999998807907104
+correct,Correct Image + Text,adaptllm_biomed,Biomed,13,1,0.23337202696477954,adaptllm_biomed,1,0.0,0.04107579588890076,0.20716020464897156,1.0000001192092896
+correct,Correct Image + Text,adaptllm_biomed,Biomed,13,2,0.1999679671235115,adaptllm_biomed,1,0.0,0.07034921646118164,0.28918153047561646,0.9999998211860657
+correct,Correct Image + Text,adaptllm_biomed,Biomed,13,3,0.1749432824778363,adaptllm_biomed,1,0.0,0.10818064212799072,0.2600567638874054,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,13,4,0.1588400478008374,adaptllm_biomed,1,0.0,0.19560913741588593,0.28273263573646545,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,13,5,0.14451335819346292,adaptllm_biomed,1,0.0,0.18942494690418243,0.2784440815448761,1.0000001192092896
+correct,Correct Image + Text,adaptllm_biomed,Biomed,13,6,0.14109316592528662,adaptllm_biomed,1,0.0,0.1800340712070465,0.29528871178627014,1.0000001192092896
+correct,Correct Image + Text,adaptllm_biomed,Biomed,13,7,0.13761609306766084,adaptllm_biomed,1,0.0,0.1359999179840088,0.29330557584762573,0.9999999403953552
+correct,Correct Image + Text,adaptllm_biomed,Biomed,17,0,0.293701833540035,adaptllm_biomed,1,0.0,0.160045325756073,0.2832839787006378,0.9999997615814209
+correct,Correct Image + Text,adaptllm_biomed,Biomed,17,1,0.25303701693687164,adaptllm_biomed,1,0.0,0.21106603741645813,0.26282599568367004,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,17,2,0.236076241493702,adaptllm_biomed,1,0.0,0.2580457925796509,0.36731043457984924,0.9999999403953552
+correct,Correct Image + Text,adaptllm_biomed,Biomed,17,3,0.2065231790576232,adaptllm_biomed,1,0.0,0.27479201555252075,0.3460783064365387,0.9999998807907104
+correct,Correct Image + Text,adaptllm_biomed,Biomed,17,4,0.18284625134618873,adaptllm_biomed,1,0.0,0.298937052488327,0.365104079246521,0.9999998807907104
+correct,Correct Image + Text,adaptllm_biomed,Biomed,17,5,0.1662546816863523,adaptllm_biomed,1,0.0,0.28206971287727356,0.3544520139694214,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,17,6,0.15992376498206934,adaptllm_biomed,1,0.0,0.28586557507514954,0.36773502826690674,1.0000001192092896
+correct,Correct Image + Text,adaptllm_biomed,Biomed,17,7,0.15432956893389388,adaptllm_biomed,1,0.0,0.2642044425010681,0.3613954782485962,0.9999999403953552
+correct,Correct Image + Text,adaptllm_biomed,Biomed,21,0,0.3677480118252962,adaptllm_biomed,1,0.0,0.19483348727226257,0.18275953829288483,0.9999998807907104
+correct,Correct Image + Text,adaptllm_biomed,Biomed,21,1,0.26539179866588275,adaptllm_biomed,1,0.0,0.19220909476280212,0.2317102998495102,0.9999998807907104
+correct,Correct Image + Text,adaptllm_biomed,Biomed,21,2,0.25265917661949944,adaptllm_biomed,1,0.0,0.20951984822750092,0.29096511006355286,1.0000001192092896
+correct,Correct Image + Text,adaptllm_biomed,Biomed,21,3,0.22628002175972786,adaptllm_biomed,1,0.0,0.27032703161239624,0.30694150924682617,1.0000001192092896
+correct,Correct Image + Text,adaptllm_biomed,Biomed,21,4,0.20259430249111174,adaptllm_biomed,1,0.0,0.2864771783351898,0.34961509704589844,0.9999998807907104
+correct,Correct Image + Text,adaptllm_biomed,Biomed,21,5,0.1797438232986074,adaptllm_biomed,1,0.0,0.28250056505203247,0.3567768335342407,0.9999998211860657
+correct,Correct Image + Text,adaptllm_biomed,Biomed,21,6,0.17315402536339014,adaptllm_biomed,1,0.0,0.29587286710739136,0.3665147125720978,1.0000001192092896
+correct,Correct Image + Text,adaptllm_biomed,Biomed,21,7,0.1691349418343028,adaptllm_biomed,1,0.0,0.2806393504142761,0.35113614797592163,0.9999998807907104
+correct,Correct Image + Text,adaptllm_biomed,Biomed,26,0,0.3718365572642496,adaptllm_biomed,1,0.0,0.11074002832174301,0.11701507866382599,1.0000001192092896
+correct,Correct Image + Text,adaptllm_biomed,Biomed,26,1,0.28031287992391873,adaptllm_biomed,1,0.0,0.1796136200428009,0.195340096950531,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,26,2,0.24938311736715882,adaptllm_biomed,1,0.0,0.1436779797077179,0.2329975962638855,0.9999999403953552
+correct,Correct Image + Text,adaptllm_biomed,Biomed,26,3,0.21563540681691548,adaptllm_biomed,1,0.0,0.20373797416687012,0.3027222752571106,0.9999997615814209
+correct,Correct Image + Text,adaptllm_biomed,Biomed,26,4,0.19017918016701105,adaptllm_biomed,1,0.0,0.19593632221221924,0.33639007806777954,1.0000001192092896
+correct,Correct Image + Text,adaptllm_biomed,Biomed,26,5,0.17185209241424818,adaptllm_biomed,1,0.0,0.191686749458313,0.32911768555641174,0.9999998807907104
+correct,Correct Image + Text,adaptllm_biomed,Biomed,26,6,0.1697883903977882,adaptllm_biomed,1,0.0,0.19438977539539337,0.28426870703697205,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,26,7,0.16676055881249957,adaptllm_biomed,1,0.0,0.17134536802768707,0.21404364705085754,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,30,0,0.32842383231981576,adaptllm_biomed,1,0.0,0.023354509845376015,0.1883954554796219,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,30,1,0.2850596432402141,adaptllm_biomed,1,0.0,0.0774933397769928,0.24423876404762268,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,30,2,0.23270844062003615,adaptllm_biomed,1,0.0,0.18473407626152039,0.3259628713130951,1.0000001192092896
+correct,Correct Image + Text,adaptllm_biomed,Biomed,30,3,0.21284808437014002,adaptllm_biomed,1,0.0,0.2548995912075043,0.3869920074939728,0.9999997019767761
+correct,Correct Image + Text,adaptllm_biomed,Biomed,30,4,0.1768896248344569,adaptllm_biomed,1,0.0,0.2535962462425232,0.3573704957962036,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,30,5,0.16381039642815406,adaptllm_biomed,1,0.0,0.2003261148929596,0.3359763026237488,1.000000238418579
+correct,Correct Image + Text,adaptllm_biomed,Biomed,30,6,0.16061138588176935,adaptllm_biomed,1,0.0,0.17435041069984436,0.27357253432273865,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,30,7,0.15593417217573652,adaptllm_biomed,1,0.0,0.1553080677986145,0.20842374861240387,0.9999998807907104
+correct,Correct Image + Text,adaptllm_biomed,Biomed,35,0,0.4526565799065445,adaptllm_biomed,1,0.0,0.190760537981987,0.17094241082668304,1.0000003576278687
+correct,Correct Image + Text,adaptllm_biomed,Biomed,35,1,0.3757152294982252,adaptllm_biomed,1,0.0,0.0845426619052887,0.04481400549411774,1.0000001192092896
+correct,Correct Image + Text,adaptllm_biomed,Biomed,35,2,0.3799819250718489,adaptllm_biomed,1,0.0,0.10861580818891525,0.21603535115718842,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,35,3,0.40894945951836903,adaptllm_biomed,1,0.0,0.0826469212770462,0.28428247570991516,1.0
+correct,Correct Image + Text,adaptllm_biomed,Biomed,35,4,0.39353451554426583,adaptllm_biomed,1,0.0,0.08129940181970596,0.2447069138288498,0.9999998807907104
+correct,Correct Image + Text,adaptllm_biomed,Biomed,35,5,0.39319610950658274,adaptllm_biomed,1,0.0,-0.015908777713775635,0.23276254534721375,1.000000238418579
+correct,Correct Image + Text,adaptllm_biomed,Biomed,35,6,0.3875852495497721,adaptllm_biomed,1,0.0,0.00903802365064621,0.23605945706367493,0.9999998807907104
+correct,Correct Image + Text,adaptllm_biomed,Biomed,35,7,0.39488744149701016,adaptllm_biomed,1,0.0,0.024838728830218315,0.19494757056236267,1.000000238418579
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,4,0,0.20909100156158855,adaptllm_remote_sensing,1,0.05,0.9999836683273315,0.03493030369281769,0.1293012648820877
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,4,1,0.17848221987234242,adaptllm_remote_sensing,1,0.0,0.9992445111274719,0.08084246516227722,0.17493721842765808
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,4,2,0.17623740468876592,adaptllm_remote_sensing,1,0.0,0.9995049834251404,-0.01186874508857727,0.14462968707084656
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,4,3,0.1749621901011458,adaptllm_remote_sensing,1,0.0,0.9996746182441711,-0.050163157284259796,0.13558140397071838
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,4,4,0.19356009592861853,adaptllm_remote_sensing,1,0.0,0.9997724294662476,-0.04680979996919632,0.15593427419662476
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,4,5,0.16243348518658943,adaptllm_remote_sensing,1,0.0,0.9997026324272156,-0.06450212746858597,0.11675737798213959
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,4,6,0.15884855714327034,adaptllm_remote_sensing,1,0.0,0.9997432231903076,-0.04250793531537056,0.10956423729658127
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,4,7,0.14489322177452643,adaptllm_remote_sensing,1,0.0,0.9994344115257263,-0.019685789942741394,0.10189364105463028
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,8,0,0.28642570410070806,adaptllm_remote_sensing,1,0.0,0.9999455809593201,0.019757021218538284,0.17260012030601501
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,8,1,0.2364442398748672,adaptllm_remote_sensing,1,0.0,0.9992812871932983,0.10010860115289688,0.18686442077159882
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,8,2,0.264770748626978,adaptllm_remote_sensing,1,0.0,0.9995288252830505,0.10664236545562744,0.059155359864234924
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,8,3,0.21947694668121587,adaptllm_remote_sensing,1,0.0,0.9994807243347168,-0.007138771004974842,0.14377298951148987
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,8,4,0.25622380989777704,adaptllm_remote_sensing,1,0.0,0.9996225833892822,-0.0607253797352314,0.14078325033187866
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,8,5,0.2266908608955058,adaptllm_remote_sensing,1,0.0,0.9995710253715515,-0.04519867151975632,0.13567525148391724
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,8,6,0.1999753350166717,adaptllm_remote_sensing,1,0.0,0.9995204210281372,-0.07163366675376892,0.1455593854188919
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,8,7,0.18241532114925396,adaptllm_remote_sensing,1,0.0,0.9992234706878662,-0.06690768897533417,0.1241057738661766
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,13,0,0.36193488041958183,adaptllm_remote_sensing,1,0.0,0.9998706579208374,0.11107802391052246,0.12450933456420898
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,13,1,0.3728341748499185,adaptllm_remote_sensing,1,0.0,0.9974141716957092,0.13540402054786682,0.04473236948251724
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,13,2,0.3453807272694967,adaptllm_remote_sensing,1,0.0,0.9982893466949463,0.1284518986940384,0.07094143331050873
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,13,3,0.34378350336775254,adaptllm_remote_sensing,1,0.0,0.9983999729156494,0.050056688487529755,0.10723888874053955
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,13,4,0.32134993209386226,adaptllm_remote_sensing,1,0.0,0.9982690811157227,0.039636917412281036,0.19738924503326416
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,13,5,0.3039818362968102,adaptllm_remote_sensing,1,0.0,0.9982277154922485,0.043342962861061096,0.1916617751121521
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,13,6,0.2926349482922912,adaptllm_remote_sensing,1,0.0,0.9985339045524597,0.038329873234033585,0.18279030919075012
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,13,7,0.2817271079027834,adaptllm_remote_sensing,1,0.0,0.998102068901062,0.015875808894634247,0.1377297341823578
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,17,0,0.3626549915257757,adaptllm_remote_sensing,1,0.0,0.9997576475143433,0.18632589280605316,0.16004270315170288
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,17,1,0.33978172589616307,adaptllm_remote_sensing,1,0.0,0.9958562850952148,0.34531131386756897,0.2054455578327179
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,17,2,0.33825212480311706,adaptllm_remote_sensing,1,0.0,0.9969285130500793,0.29330378770828247,0.24981896579265594
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,17,3,0.3043541043199254,adaptllm_remote_sensing,1,0.0,0.9961919784545898,0.24566660821437836,0.2671909034252167
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,17,4,0.29495395875028496,adaptllm_remote_sensing,1,0.0,0.9964244961738586,0.2015364170074463,0.2939766049385071
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,17,5,0.29084082692161,adaptllm_remote_sensing,1,0.0,0.9968156814575195,0.1845637410879135,0.2797887325286865
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,17,6,0.27356623075436537,adaptllm_remote_sensing,1,0.0,0.9967599511146545,0.22159382700920105,0.2845670282840729
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,17,7,0.2537780923615879,adaptllm_remote_sensing,1,0.0,0.9957062005996704,0.22145670652389526,0.2654721140861511
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,21,0,0.3827787417864156,adaptllm_remote_sensing,1,0.0,0.9996461272239685,0.20394369959831238,0.1954958438873291
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,21,1,0.3310371144957169,adaptllm_remote_sensing,1,0.0,0.9929701685905457,0.26875534653663635,0.18964599072933197
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,21,2,0.32048870990615097,adaptllm_remote_sensing,1,0.0,0.9927952885627747,0.25308024883270264,0.20681709051132202
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,21,3,0.2979857894714795,adaptllm_remote_sensing,1,0.0,0.9901607632637024,0.24250929057598114,0.262849360704422
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,21,4,0.2861798750477544,adaptllm_remote_sensing,1,0.0,0.989205539226532,0.20305654406547546,0.27969151735305786
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,21,5,0.2729282821772161,adaptllm_remote_sensing,1,0.0,0.9891891479492188,0.1964293271303177,0.2708028554916382
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,21,6,0.25244635373724805,adaptllm_remote_sensing,1,0.0,0.9873040914535522,0.21716295182704926,0.28568413853645325
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,21,7,0.24065467374779215,adaptllm_remote_sensing,1,0.0,0.9842113256454468,0.2129065990447998,0.26276397705078125
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,26,0,0.3776261116659393,adaptllm_remote_sensing,1,0.0,0.9993683099746704,0.29505401849746704,0.11632902920246124
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,26,1,0.33145775049978055,adaptllm_remote_sensing,1,0.0,0.9907506108283997,0.2801312208175659,0.19004541635513306
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,26,2,0.31762916399640767,adaptllm_remote_sensing,1,0.0,0.9910504221916199,0.3120681047439575,0.15642455220222473
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,26,3,0.31864590233597634,adaptllm_remote_sensing,1,0.0,0.9887880086898804,0.26646289229393005,0.21720540523529053
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,26,4,0.312332649105119,adaptllm_remote_sensing,1,0.0,0.9875622987747192,0.22372271120548248,0.2049761265516281
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,26,5,0.29267512178705174,adaptllm_remote_sensing,1,0.0,0.9878896474838257,0.2689252197742462,0.19749999046325684
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,26,6,0.2759635692104617,adaptllm_remote_sensing,1,0.0,0.9855433702468872,0.29245540499687195,0.204425647854805
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,26,7,0.2731067587319169,adaptllm_remote_sensing,1,0.0,0.9816616773605347,0.3302389681339264,0.17552252113819122
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,30,0,0.4556107686197218,adaptllm_remote_sensing,1,0.0,0.9991212487220764,0.39535513520240784,0.024098660796880722
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,30,1,0.4046060741284913,adaptllm_remote_sensing,1,0.0,0.9949274063110352,0.43102192878723145,0.08570978790521622
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,30,2,0.4000641112590403,adaptllm_remote_sensing,1,0.0,0.9934293627738953,0.37497225403785706,0.19155141711235046
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,30,3,0.386716883711708,adaptllm_remote_sensing,1,0.0,0.9914119243621826,0.33030444383621216,0.25520557165145874
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,30,4,0.40309028409812886,adaptllm_remote_sensing,1,0.0,0.9912026524543762,0.2889562249183655,0.2562792897224426
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,30,5,0.3846649736412336,adaptllm_remote_sensing,1,0.0,0.991888701915741,0.3453744947910309,0.2066594958305359
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,30,6,0.35434889552398835,adaptllm_remote_sensing,1,0.0,0.9905281662940979,0.42113417387008667,0.1815790832042694
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,30,7,0.33650852132951875,adaptllm_remote_sensing,1,0.0,0.9900315403938293,0.5003736019134521,0.1613934338092804
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,35,0,0.4458428641835197,adaptllm_remote_sensing,1,0.0,0.998852550983429,0.07921571284532547,0.19311931729316711
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,35,1,0.3741684900266186,adaptllm_remote_sensing,1,0.0,0.9945117235183716,0.2362622320652008,0.08385521173477173
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,35,2,0.3677889247999206,adaptllm_remote_sensing,1,0.0,0.9939370155334473,0.1542932093143463,0.11769143491983414
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,35,3,0.3680001591663969,adaptllm_remote_sensing,1,0.0,0.9919893145561218,0.22872138023376465,0.09841862320899963
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,35,4,0.35085639172691574,adaptllm_remote_sensing,1,0.0,0.9893049597740173,0.15406090021133423,0.10210637003183365
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,35,5,0.37004227726422945,adaptllm_remote_sensing,1,0.0,0.9895668029785156,0.25117358565330505,0.01846139505505562
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,35,6,0.3542766332022703,adaptllm_remote_sensing,1,0.0,0.9890944957733154,0.23001763224601746,0.03144557774066925
+shuffled_image,Shuffled Image + Text,adaptllm_remote_sensing,Remote Sensing,35,7,0.3365511368762106,adaptllm_remote_sensing,1,0.0,0.9852869510650635,0.3078649640083313,0.04795263707637787
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,4,0,0.2332129399605044,adaptllm_food,1,0.0,0.034711871296167374,0.9999392032623291,0.25164949893951416
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,4,1,0.186992834676918,adaptllm_food,1,0.0,0.08487948030233383,0.9998596906661987,0.2170451432466507
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,4,2,0.176716488957746,adaptllm_food,1,0.0,-0.011292538605630398,0.9997954368591309,0.20017102360725403
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,4,3,0.15991581798472712,adaptllm_food,1,0.0,-0.052282556891441345,0.9997643232345581,0.19718536734580994
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,4,4,0.15340134518429727,adaptllm_food,1,0.0,-0.04850078746676445,0.9996180534362793,0.22171790897846222
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,4,5,0.14658119915723566,adaptllm_food,1,0.0,-0.06708062440156937,0.9995256066322327,0.23221278190612793
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,4,6,0.14352668822378903,adaptllm_food,1,0.0,-0.0438789464533329,0.9996083974838257,0.23641400039196014
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,4,7,0.1411295367770329,adaptllm_food,1,0.0,-0.019280212000012398,0.9996383190155029,0.24640148878097534
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,8,0,0.2221792612277936,adaptllm_food,1,0.0,0.016720101237297058,0.9997612833976746,0.12120077013969421
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,8,1,0.18624718212548377,adaptllm_food,1,0.0,0.09758862107992172,0.9995918273925781,0.12667304277420044
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,8,2,0.1723456779695854,adaptllm_food,1,0.0,0.1022653728723526,0.9994575381278992,0.11374378949403763
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,8,3,0.14923525290091996,adaptllm_food,1,0.0,-0.01758231781423092,0.9991720914840698,0.08264174312353134
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,8,4,0.13997324354177532,adaptllm_food,1,0.0,-0.07071766257286072,0.9987269043922424,0.127639040350914
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,8,5,0.1382321690295061,adaptllm_food,1,0.0,-0.06076973304152489,0.9983906149864197,0.16159981489181519
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,8,6,0.13862649169042682,adaptllm_food,1,0.0,-0.08298654854297638,0.9986857771873474,0.17265832424163818
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,8,7,0.13865131537042052,adaptllm_food,1,0.0,-0.08515822887420654,0.998531699180603,0.1659594625234604
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,13,0,0.24972575407954187,adaptllm_food,1,0.0,0.1084539145231247,0.9993717670440674,0.30416274070739746
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,13,1,0.229073580483884,adaptllm_food,1,0.0,0.12082476168870926,0.9984106421470642,0.21056078374385834
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,13,2,0.20121387427338194,adaptllm_food,1,0.0,0.1152857318520546,0.997942328453064,0.2882409989833832
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,13,3,0.19173994606562392,adaptllm_food,1,0.0,0.02725445106625557,0.9960252642631531,0.25435131788253784
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,13,4,0.18669072863949113,adaptllm_food,1,0.0,0.018214775249361992,0.995160698890686,0.27293989062309265
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,13,5,0.18299842873294012,adaptllm_food,1,0.0,0.01348663866519928,0.9949430227279663,0.26664701104164124
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,13,6,0.18136728932898227,adaptllm_food,1,0.0,0.013689432293176651,0.9953355193138123,0.2850269675254822
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,13,7,0.18203179502103833,adaptllm_food,1,0.0,-0.0013481397181749344,0.9956319332122803,0.2863408327102661
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,17,0,0.2785964491218988,adaptllm_food,1,0.0,0.18640047311782837,0.9992354512214661,0.2819262742996216
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,17,1,0.269419531963617,adaptllm_food,1,0.0,0.3598780632019043,0.9986003041267395,0.26178520917892456
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,17,2,0.24205226650970216,adaptllm_food,1,0.0,0.29779818654060364,0.997562825679779,0.36321958899497986
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,17,3,0.22059653427578488,adaptllm_food,1,0.0,0.24321018159389496,0.9945547580718994,0.33682960271835327
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,17,4,0.20527223494924898,adaptllm_food,1,0.0,0.19045519828796387,0.9928509593009949,0.35184240341186523
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,17,5,0.2012378994108647,adaptllm_food,1,0.0,0.17255449295043945,0.9908061623573303,0.3376914858818054
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,17,6,0.19896025384024754,adaptllm_food,1,0.0,0.20905908942222595,0.9910817742347717,0.3523789048194885
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,17,7,0.1999861730284934,adaptllm_food,1,0.0,0.2147882580757141,0.9907104969024658,0.3473297655582428
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,21,0,0.37405167260133393,adaptllm_food,1,0.0,0.20480546355247498,0.9992422461509705,0.18041400611400604
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,21,1,0.3377541924535134,adaptllm_food,1,0.0,0.29041701555252075,0.9981054067611694,0.23115304112434387
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,21,2,0.2882779043370395,adaptllm_food,1,0.0,0.2650608718395233,0.9961317777633667,0.2881765365600586
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,21,3,0.24430291778901278,adaptllm_food,1,0.0,0.24511153995990753,0.9880581498146057,0.3025839924812317
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,21,4,0.21935788774183318,adaptllm_food,1,0.0,0.19241520762443542,0.9817958474159241,0.33346840739250183
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,21,5,0.21124070743332712,adaptllm_food,1,0.0,0.19500750303268433,0.9713359475135803,0.3276715576648712
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,21,6,0.2107085334777875,adaptllm_food,1,0.0,0.2073044627904892,0.968574047088623,0.334050714969635
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,21,7,0.21391957254141103,adaptllm_food,1,0.0,0.21702080965042114,0.9693467617034912,0.31999337673187256
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,26,0,0.42933546975320397,adaptllm_food,1,0.0,0.3000539243221283,0.9992983341217041,0.1179683655500412
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,26,1,0.4304673458513726,adaptllm_food,1,0.0,0.3157564699649811,0.9983071684837341,0.18993796408176422
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,26,2,0.3365088027397323,adaptllm_food,1,0.0,0.34297341108322144,0.9949596524238586,0.2255985140800476
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,26,3,0.25851069319572145,adaptllm_food,1,0.0,0.2819804251194,0.9806186556816101,0.27867886424064636
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,26,4,0.22591886900613498,adaptllm_food,1,0.0,0.23137447237968445,0.9693160057067871,0.2977747619152069
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,26,5,0.21847596957054202,adaptllm_food,1,0.0,0.26726505160331726,0.9513503313064575,0.26659542322158813
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,26,6,0.23249482707847421,adaptllm_food,1,0.0,0.28249457478523254,0.9483605027198792,0.21863031387329102
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,26,7,0.25273648381958924,adaptllm_food,1,0.0,0.33854949474334717,0.9543857574462891,0.140854150056839
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,30,0,0.3991973901412916,adaptllm_food,1,0.0,0.399964302778244,0.9991084337234497,0.1866014003753662
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,30,1,0.3949225461700933,adaptllm_food,1,0.0,0.4559176564216614,0.9985340237617493,0.24091874063014984
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,30,2,0.27439293016417965,adaptllm_food,1,0.0,0.4085315465927124,0.9958863854408264,0.3234117031097412
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,30,3,0.2294848317469375,adaptllm_food,1,0.0,0.36507758498191833,0.9886156320571899,0.3764398694038391
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,30,4,0.20122189327260448,adaptllm_food,1,0.0,0.31429991126060486,0.9830600023269653,0.340739905834198
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,30,5,0.20430637728918327,adaptllm_food,1,0.0,0.37485677003860474,0.9772258400917053,0.3077428638935089
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,30,6,0.22218366003918008,adaptllm_food,1,0.0,0.45273756980895996,0.9767430424690247,0.2397134006023407
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,30,7,0.2596801643003957,adaptllm_food,1,0.0,0.5371073484420776,0.9813552498817444,0.16661857068538666
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,35,0,0.5765556277481069,adaptllm_food,1,0.0,0.0794944167137146,0.99934983253479,0.16903874278068542
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,35,1,0.5896751817303915,adaptllm_food,1,0.0,0.2619905173778534,0.9992302060127258,0.0443141832947731
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,35,2,0.5177798606134438,adaptllm_food,1,0.0,0.20879429578781128,0.9982548952102661,0.21959277987480164
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,35,3,0.4363286128548504,adaptllm_food,1,0.0,0.28818100690841675,0.9968336820602417,0.2849111557006836
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,35,4,0.40792441191834294,adaptllm_food,1,0.0,0.22105392813682556,0.995644748210907,0.24138855934143066
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,35,5,0.36260635236811745,adaptllm_food,1,0.0,0.3131539225578308,0.9946758151054382,0.22433233261108398
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,35,6,0.37510338962124473,adaptllm_food,1,0.0,0.3163144588470459,0.9949108362197876,0.23603203892707825
+shuffled_image,Shuffled Image + Text,adaptllm_food,Food,35,7,0.41499279789341215,adaptllm_food,1,0.0,0.4034378230571747,0.9957917928695679,0.1989591419696808
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,4,0,0.18855800219604313,adaptllm_biomed,1,0.0,0.13004525005817413,0.25225186347961426,0.9999216794967651
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,4,1,0.1750023124561269,adaptllm_biomed,1,0.0,0.18163244426250458,0.21761128306388855,0.999764621257782
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,4,2,0.15883626299347206,adaptllm_biomed,1,0.15,0.14926575124263763,0.2001626342535019,0.9996551275253296
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,4,3,0.14834480344511006,adaptllm_biomed,1,0.0,0.1398044377565384,0.1975390464067459,0.9995481371879578
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,4,4,0.12856872799520824,adaptllm_biomed,1,0.0,0.1506154090166092,0.22640778124332428,0.9977724552154541
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,4,5,0.11971551827618321,adaptllm_biomed,1,0.0,0.11605450510978699,0.2346443235874176,0.9972629547119141
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,4,6,0.11704053706724171,adaptllm_biomed,1,0.0,0.10510889440774918,0.23947598040103912,0.9971287250518799
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,4,7,0.11722564817929594,adaptllm_biomed,1,0.0,0.0994473323225975,0.24934983253479004,0.9979146718978882
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,8,0,0.20556990003368164,adaptllm_biomed,1,0.0,0.1725303828716278,0.12272034585475922,0.9998250007629395
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,8,1,0.21026756590049211,adaptllm_biomed,1,0.0,0.1948130577802658,0.1305050104856491,0.9995652437210083
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,8,2,0.20775156872633135,adaptllm_biomed,1,0.05,0.06742212176322937,0.11442945897579193,0.9995889067649841
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,8,3,0.17869687896568917,adaptllm_biomed,1,0.1,0.15007734298706055,0.08588098734617233,0.9994727969169617
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,8,4,0.13894128778887022,adaptllm_biomed,1,0.0,0.13841211795806885,0.12938670814037323,0.9986559152603149
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,8,5,0.12219815561231467,adaptllm_biomed,1,0.0,0.13480740785598755,0.16373564302921295,0.9981236457824707
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,8,6,0.11791606415056298,adaptllm_biomed,1,0.0,0.13854573667049408,0.17768438160419464,0.9976578950881958
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,8,7,0.11874117366412214,adaptllm_biomed,1,0.0,0.11592243611812592,0.17261022329330444,0.9977949857711792
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,13,0,0.22483822294053535,adaptllm_biomed,1,0.0,0.1262957602739334,0.30263450741767883,0.9997709393501282
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,13,1,0.23486297509520074,adaptllm_biomed,1,0.0,0.04405134543776512,0.2065957635641098,0.9990193843841553
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,13,2,0.20078608907519907,adaptllm_biomed,1,0.0,0.06883776187896729,0.2880029082298279,0.9990957975387573
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,13,3,0.1764469902039346,adaptllm_biomed,1,0.0,0.11286517232656479,0.2572624981403351,0.9985201358795166
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,13,4,0.15877887755711803,adaptllm_biomed,1,0.0,0.1968846619129181,0.27943843603134155,0.9908967614173889
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,13,5,0.1421758307845624,adaptllm_biomed,1,0.0,0.19042176008224487,0.27150148153305054,0.9887034893035889
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,13,6,0.13790767218280903,adaptllm_biomed,1,0.0,0.18687348067760468,0.2902213931083679,0.9874385595321655
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,13,7,0.13555777644458522,adaptllm_biomed,1,0.0,0.14659389853477478,0.2863420844078064,0.9896711111068726
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,17,0,0.293505146668161,adaptllm_biomed,1,0.0,0.16105946898460388,0.28412553668022156,0.99979567527771
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,17,1,0.2553872700551758,adaptllm_biomed,1,0.0,0.21241579949855804,0.2632777690887451,0.9986993670463562
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,17,2,0.23601011280117304,adaptllm_biomed,1,0.0,0.25496453046798706,0.36802080273628235,0.9983463287353516
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,17,3,0.20845677138338914,adaptllm_biomed,1,0.0,0.2712733745574951,0.34241122007369995,0.9973578453063965
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,17,4,0.18027080589248903,adaptllm_biomed,1,0.0,0.2879891097545624,0.3665633201599121,0.9839199781417847
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,17,5,0.16143186116000136,adaptllm_biomed,1,0.0,0.2659047842025757,0.35572105646133423,0.9811714291572571
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,17,6,0.15395758263195097,adaptllm_biomed,1,0.0,0.2650757133960724,0.36949121952056885,0.9775307774543762
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,17,7,0.1502265366715893,adaptllm_biomed,1,0.0,0.24657204747200012,0.3602418303489685,0.9792518615722656
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,21,0,0.36667333427493454,adaptllm_biomed,1,0.0,0.19532974064350128,0.18629112839698792,0.9997974038124084
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,21,1,0.26910516203903445,adaptllm_biomed,1,0.0,0.19343671202659607,0.2284715622663498,0.9974851608276367
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,21,2,0.2554488840032553,adaptllm_biomed,1,0.0,0.21362176537513733,0.28807002305984497,0.993806004524231
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,21,3,0.23323190861255905,adaptllm_biomed,1,0.0,0.26861175894737244,0.2959568500518799,0.9873045682907104
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,21,4,0.22068935567217074,adaptllm_biomed,1,0.0,0.27241069078445435,0.32986214756965637,0.9513770341873169
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,21,5,0.1925443516140304,adaptllm_biomed,1,0.0,0.2833213806152344,0.34317120909690857,0.9348744750022888
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,21,6,0.18614711124921718,adaptllm_biomed,1,0.0,0.276837021112442,0.3416712284088135,0.918130099773407
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,21,7,0.18172558685573326,adaptllm_biomed,1,0.0,0.26815691590309143,0.3235071301460266,0.9168853163719177
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,26,0,0.37100750017504397,adaptllm_biomed,1,0.0,0.11146993935108185,0.11950071156024933,0.9997956156730652
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,26,1,0.2803110453354135,adaptllm_biomed,1,0.0,0.1906830370426178,0.20917397737503052,0.9971202611923218
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,26,2,0.25115745105030945,adaptllm_biomed,1,0.0,0.15162710845470428,0.23232600092887878,0.9930663704872131
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,26,3,0.21652784227290203,adaptllm_biomed,1,0.0,0.22087571024894714,0.3065224587917328,0.9882912635803223
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,26,4,0.20174013638626126,adaptllm_biomed,1,0.0,0.22537481784820557,0.3077922463417053,0.941089928150177
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,26,5,0.17671791650829574,adaptllm_biomed,1,0.0,0.23405207693576813,0.3182503581047058,0.9180476665496826
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,26,6,0.17292882405206386,adaptllm_biomed,1,0.0,0.22102484107017517,0.27473214268684387,0.8925721645355225
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,26,7,0.16601971885009797,adaptllm_biomed,1,0.0,0.21137753129005432,0.22565048933029175,0.8801963329315186
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,30,0,0.3287153413909162,adaptllm_biomed,1,0.0,0.026048162952065468,0.19139796495437622,0.9995692372322083
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,30,1,0.2850177964748204,adaptllm_biomed,1,0.0,0.09525652229785919,0.25580331683158875,0.9972356557846069
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,30,2,0.23131902017995837,adaptllm_biomed,1,0.0,0.19071251153945923,0.3282209038734436,0.9930585622787476
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,30,3,0.21287481212737575,adaptllm_biomed,1,0.0,0.2695583403110504,0.38963717222213745,0.9906437397003174
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,30,4,0.18172913092771328,adaptllm_biomed,1,0.05,0.28661543130874634,0.34773701429367065,0.959476113319397
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,30,5,0.1666916374527832,adaptllm_biomed,1,0.0,0.25327277183532715,0.3412344753742218,0.9426162242889404
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,30,6,0.15998959125378573,adaptllm_biomed,1,0.0,0.2188921868801117,0.296062707901001,0.9177876114845276
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,30,7,0.1506064506794025,adaptllm_biomed,1,0.0,0.2134605497121811,0.26008614897727966,0.9109959602355957
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,35,0,0.4521369633925924,adaptllm_biomed,1,0.0,0.1897715926170349,0.17668171226978302,0.9994734525680542
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,35,1,0.37226680196265066,adaptllm_biomed,1,0.0,0.11061221361160278,0.058574579656124115,0.9970940947532654
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,35,2,0.37979947306317124,adaptllm_biomed,1,0.0,0.13453786075115204,0.22407709062099457,0.9952569007873535
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,35,3,0.4030901193885882,adaptllm_biomed,1,0.0,0.12246501445770264,0.31386229395866394,0.9941674470901489
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,35,4,0.36881993214323205,adaptllm_biomed,1,0.0,0.19755911827087402,0.3183627128601074,0.9711971879005432
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,35,5,0.3603851615417906,adaptllm_biomed,1,0.0,0.13306428492069244,0.33400759100914,0.965034008026123
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,35,6,0.3500885270498511,adaptllm_biomed,1,0.0,0.14892135560512543,0.33427852392196655,0.9602426290512085
+shuffled_image,Shuffled Image + Text,adaptllm_biomed,Biomed,35,7,0.34857764836735644,adaptllm_biomed,1,0.0,0.18245136737823486,0.31285861134529114,0.9576875567436218
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,4,0,0.22113290483539463,adaptllm_remote_sensing,1,0.05,0.9738339185714722,0.04549368843436241,0.13650275766849518
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,4,1,0.19368168890873502,adaptllm_remote_sensing,1,0.0,0.9810761213302612,0.08579152822494507,0.17565952241420746
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,4,2,0.1872988712754989,adaptllm_remote_sensing,1,0.0,0.9860767722129822,-0.012592029757797718,0.13944441080093384
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,4,3,0.1864897387116551,adaptllm_remote_sensing,1,0.0,0.9860171675682068,-0.054170846939086914,0.12475965917110443
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,4,4,0.20506404020392383,adaptllm_remote_sensing,1,0.0,0.9908695220947266,-0.04693598300218582,0.14832405745983124
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,4,5,0.17256202986272495,adaptllm_remote_sensing,1,0.0,0.9890092611312866,-0.06496686488389969,0.1123962551355362
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,4,6,0.16934108448799587,adaptllm_remote_sensing,1,0.0,0.9895771145820618,-0.041426271200180054,0.10681450366973877
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,4,7,0.15407514277324555,adaptllm_remote_sensing,1,0.0,0.9881972670555115,-0.01686250790953636,0.09795232117176056
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,8,0,0.31977190098037445,adaptllm_remote_sensing,1,0.0,0.9424991607666016,0.02818346954882145,0.15218576788902283
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,8,1,0.28018503783251375,adaptllm_remote_sensing,1,0.0,0.9684216976165771,0.10649527609348297,0.1721351444721222
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,8,2,0.29747643915626787,adaptllm_remote_sensing,1,0.0,0.9799059629440308,0.10502514243125916,0.05533719062805176
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,8,3,0.24899636608662856,adaptllm_remote_sensing,1,0.0,0.9782050848007202,-0.009453489445149899,0.12482541799545288
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,8,4,0.2836235662447116,adaptllm_remote_sensing,1,0.0,0.9826460480690002,-0.05573590472340584,0.13095997273921967
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,8,5,0.25085954543401606,adaptllm_remote_sensing,1,0.0,0.98325514793396,-0.04419911280274391,0.129021555185318
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,8,6,0.2216340143896609,adaptllm_remote_sensing,1,0.0,0.9829806089401245,-0.06410133093595505,0.13941378891468048
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,8,7,0.20138153379651494,adaptllm_remote_sensing,1,0.0,0.9809970855712891,-0.05421001836657524,0.12184397131204605
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,13,0,0.3697760668689602,adaptllm_remote_sensing,1,0.0,0.9322407245635986,0.09419803321361542,0.13331644237041473
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,13,1,0.3835132152852216,adaptllm_remote_sensing,1,0.0,0.9563299417495728,0.12735456228256226,0.026488494127988815
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,13,2,0.34833924385944137,adaptllm_remote_sensing,1,0.0,0.9666662216186523,0.1137990728020668,0.054684195667505264
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,13,3,0.36005269778718624,adaptllm_remote_sensing,1,0.0,0.9532991647720337,0.03205040842294693,0.09352253377437592
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,13,4,0.3239817977909716,adaptllm_remote_sensing,1,0.0,0.9648488759994507,0.027957314625382423,0.18769167363643646
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,13,5,0.30665505433961227,adaptllm_remote_sensing,1,0.0,0.9680611491203308,0.029163895174860954,0.18418869376182556
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,13,6,0.288929824433123,adaptllm_remote_sensing,1,0.0,0.9679093360900879,0.03060167469084263,0.17245852947235107
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,13,7,0.2746098996388165,adaptllm_remote_sensing,1,0.0,0.9667062759399414,0.010940587148070335,0.13316482305526733
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,17,0,0.40997507355950175,adaptllm_remote_sensing,1,0.0,0.9028939008712769,0.1871781349182129,0.1491437405347824
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,17,1,0.363382737102212,adaptllm_remote_sensing,1,0.0,0.9341645240783691,0.33673107624053955,0.1993587762117386
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,17,2,0.36098371701524357,adaptllm_remote_sensing,1,0.0,0.9461348056793213,0.2945731580257416,0.24235042929649353
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,17,3,0.33687130441322816,adaptllm_remote_sensing,1,0.0,0.9246149659156799,0.2540150284767151,0.25926169753074646
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,17,4,0.31585997333436505,adaptllm_remote_sensing,1,0.0,0.9419323801994324,0.2231496125459671,0.3005625605583191
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,17,5,0.30834152368203543,adaptllm_remote_sensing,1,0.0,0.9506822228431702,0.20769590139389038,0.28961387276649475
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,17,6,0.2848992659469379,adaptllm_remote_sensing,1,0.0,0.9415091276168823,0.24434207379817963,0.2871543765068054
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,17,7,0.2637395083594934,adaptllm_remote_sensing,1,0.0,0.9359444975852966,0.24847961962223053,0.2770000100135803
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,21,0,0.43570578603505017,adaptllm_remote_sensing,1,0.0,0.8531643152236938,0.2784743309020996,0.15320682525634766
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,21,1,0.3707620965383647,adaptllm_remote_sensing,1,0.0,0.8979558944702148,0.33314764499664307,0.16269104182720184
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,21,2,0.3515308900733359,adaptllm_remote_sensing,1,0.0,0.9080533385276794,0.29849153757095337,0.19294874370098114
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,21,3,0.339121749928765,adaptllm_remote_sensing,1,0.0,0.868905782699585,0.28160279989242554,0.2209988832473755
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,21,4,0.32006308756243157,adaptllm_remote_sensing,1,0.0,0.8915334343910217,0.21876008808612823,0.2517909109592438
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,21,5,0.29898929465104696,adaptllm_remote_sensing,1,0.0,0.8920779228210449,0.21163831651210785,0.24926602840423584
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,21,6,0.279674996864575,adaptllm_remote_sensing,1,0.0,0.8845198154449463,0.23099969327449799,0.26334062218666077
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,21,7,0.25816547948021273,adaptllm_remote_sensing,1,0.0,0.8858423233032227,0.2441774308681488,0.2584572434425354
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,26,0,0.4613287098319674,adaptllm_remote_sensing,1,0.0,0.7841294407844543,0.27020567655563354,0.1626168191432953
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,26,1,0.3514115665229184,adaptllm_remote_sensing,1,0.0,0.8369762301445007,0.321101576089859,0.1741507351398468
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,26,2,0.34521767561648603,adaptllm_remote_sensing,1,0.0,0.8574753999710083,0.38942834734916687,0.13561677932739258
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,26,3,0.3299537629621086,adaptllm_remote_sensing,1,0.0,0.8523997068405151,0.32012009620666504,0.20467451214790344
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,26,4,0.3453704762022983,adaptllm_remote_sensing,1,0.0,0.8540390729904175,0.2785894274711609,0.2084912210702896
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,26,5,0.3175057539663798,adaptllm_remote_sensing,1,0.0,0.8621906042098999,0.32346999645233154,0.18115368485450745
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,26,6,0.30129743486986643,adaptllm_remote_sensing,1,0.0,0.8629764318466187,0.3597688376903534,0.16021482646465302
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,26,7,0.29077002950190395,adaptllm_remote_sensing,1,0.0,0.8768160343170166,0.4008277356624603,0.15493521094322205
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,30,0,0.5102830036805006,adaptllm_remote_sensing,1,0.0,0.8215675354003906,0.3596619665622711,0.02544427290558815
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,30,1,0.42512632951558066,adaptllm_remote_sensing,1,0.0,0.8697237372398376,0.4461444616317749,0.09139004349708557
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,30,2,0.4399908257117702,adaptllm_remote_sensing,1,0.0,0.8922640085220337,0.4365048408508301,0.1894959807395935
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,30,3,0.40786161608460547,adaptllm_remote_sensing,1,0.0,0.9150247573852539,0.3887247145175934,0.24645480513572693
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,30,4,0.44106873785467315,adaptllm_remote_sensing,1,0.0,0.9029154777526855,0.3353906571865082,0.24231472611427307
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,30,5,0.41773674264140914,adaptllm_remote_sensing,1,0.0,0.9075021743774414,0.37521374225616455,0.18539631366729736
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,30,6,0.3883562892142019,adaptllm_remote_sensing,1,0.0,0.9158227443695068,0.4624560475349426,0.15820027887821198
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,30,7,0.36600251974613573,adaptllm_remote_sensing,1,0.0,0.930166482925415,0.5423051118850708,0.14611488580703735
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,35,0,0.5369549265584908,adaptllm_remote_sensing,1,0.0,0.825711190700531,-0.018152780830860138,0.11944123357534409
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,35,1,0.44192623469993936,adaptllm_remote_sensing,1,0.0,0.8818455338478088,0.16121138632297516,0.08254639804363251
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,35,2,0.4222299398580338,adaptllm_remote_sensing,1,0.0,0.8914644122123718,0.10680288076400757,0.11940594017505646
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,35,3,0.3634530705238461,adaptllm_remote_sensing,1,0.0,0.9025119543075562,0.15386295318603516,0.10665056109428406
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,35,4,0.37821607143800473,adaptllm_remote_sensing,1,0.0,0.9018369913101196,0.10477811098098755,0.08484697341918945
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,35,5,0.40320838044615837,adaptllm_remote_sensing,1,0.0,0.8882570266723633,0.2327004075050354,0.03278261050581932
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,35,6,0.3814011570221651,adaptllm_remote_sensing,1,0.0,0.8911150693893433,0.18325559794902802,0.012374618090689182
+text_only,Text-only,adaptllm_remote_sensing,Remote Sensing,35,7,0.36982852714186265,adaptllm_remote_sensing,1,0.0,0.9243574738502502,0.3083518445491791,0.022024476900696754
+text_only,Text-only,adaptllm_food,Food,4,0,0.22666120320827882,adaptllm_food,1,0.0,0.07434559613466263,0.9643875956535339,0.2552061378955841
+text_only,Text-only,adaptllm_food,Food,4,1,0.18447507427622656,adaptllm_food,1,0.0,0.1411728858947754,0.9684650897979736,0.22254778444766998
+text_only,Text-only,adaptllm_food,Food,4,2,0.1730579231136533,adaptllm_food,1,0.0,0.04261641949415207,0.9716984033584595,0.20574581623077393
+text_only,Text-only,adaptllm_food,Food,4,3,0.15655883948415075,adaptllm_food,1,0.0,0.002929713111370802,0.9713311791419983,0.19590793550014496
+text_only,Text-only,adaptllm_food,Food,4,4,0.1498448693061038,adaptllm_food,1,0.0,-0.0019612987525761127,0.9708401560783386,0.2331121563911438
+text_only,Text-only,adaptllm_food,Food,4,5,0.1442546435678982,adaptllm_food,1,0.0,-0.01714741252362728,0.9723595976829529,0.24478411674499512
+text_only,Text-only,adaptllm_food,Food,4,6,0.14109273722436216,adaptllm_food,1,0.0,0.006758479867130518,0.9728460907936096,0.2544460594654083
+text_only,Text-only,adaptllm_food,Food,4,7,0.139113005506277,adaptllm_food,1,0.0,0.03140196204185486,0.9730876088142395,0.26483723521232605
+text_only,Text-only,adaptllm_food,Food,8,0,0.22125496832746694,adaptllm_food,1,0.0,0.09836487472057343,0.9197491407394409,0.15265072882175446
+text_only,Text-only,adaptllm_food,Food,8,1,0.19106912868030235,adaptllm_food,1,0.0,0.18357224762439728,0.9430804252624512,0.1623755693435669
+text_only,Text-only,adaptllm_food,Food,8,2,0.17839072515292298,adaptllm_food,1,0.0,0.18154364824295044,0.9442427158355713,0.14379151165485382
+text_only,Text-only,adaptllm_food,Food,8,3,0.15334512284802837,adaptllm_food,1,0.0,0.07967347651720047,0.937879204750061,0.11489393562078476
+text_only,Text-only,adaptllm_food,Food,8,4,0.14280556855744406,adaptllm_food,1,0.0,0.009306449443101883,0.9372209310531616,0.1587022840976715
+text_only,Text-only,adaptllm_food,Food,8,5,0.13932956505762428,adaptllm_food,1,0.0,0.008585041388869286,0.9417157173156738,0.1964028775691986
+text_only,Text-only,adaptllm_food,Food,8,6,0.13980893773412767,adaptllm_food,1,0.0,-0.005739384330809116,0.9461910128593445,0.20799267292022705
+text_only,Text-only,adaptllm_food,Food,8,7,0.13990255533299628,adaptllm_food,1,0.0,-0.006112302653491497,0.9508664608001709,0.19833926856517792
+text_only,Text-only,adaptllm_food,Food,13,0,0.26854225013894556,adaptllm_food,1,0.0,0.15784764289855957,0.8853800296783447,0.32098519802093506
+text_only,Text-only,adaptllm_food,Food,13,1,0.2332834198319053,adaptllm_food,1,0.0,0.22291764616966248,0.9100483655929565,0.18838948011398315
+text_only,Text-only,adaptllm_food,Food,13,2,0.2069098971449916,adaptllm_food,1,0.0,0.2021622359752655,0.9127732515335083,0.26810094714164734
+text_only,Text-only,adaptllm_food,Food,13,3,0.18952123830768658,adaptllm_food,1,0.0,0.14203889667987823,0.9116705060005188,0.2777344584465027
+text_only,Text-only,adaptllm_food,Food,13,4,0.17866205418816608,adaptllm_food,1,0.0,0.11477363109588623,0.9117838144302368,0.319209486246109
+text_only,Text-only,adaptllm_food,Food,13,5,0.17384044507064284,adaptllm_food,1,0.0,0.10684527456760406,0.9190111756324768,0.32016319036483765
+text_only,Text-only,adaptllm_food,Food,13,6,0.17313929408541312,adaptllm_food,1,0.0,0.1033831387758255,0.9228304624557495,0.32299554347991943
+text_only,Text-only,adaptllm_food,Food,13,7,0.17355677922953452,adaptllm_food,1,0.0,0.08306141197681427,0.9247941374778748,0.317444384098053
+text_only,Text-only,adaptllm_food,Food,17,0,0.3098672997911427,adaptllm_food,1,0.0,0.19933587312698364,0.8733680844306946,0.2548644542694092
+text_only,Text-only,adaptllm_food,Food,17,1,0.2962287416747978,adaptllm_food,1,0.0,0.4213501513004303,0.9108041524887085,0.23922961950302124
+text_only,Text-only,adaptllm_food,Food,17,2,0.2606391189063944,adaptllm_food,1,0.0,0.37191659212112427,0.9099894165992737,0.35598695278167725
+text_only,Text-only,adaptllm_food,Food,17,3,0.23548109401206999,adaptllm_food,1,0.0,0.3416193425655365,0.9028675556182861,0.37042129039764404
+text_only,Text-only,adaptllm_food,Food,17,4,0.21207333767652684,adaptllm_food,1,0.0,0.2868536114692688,0.8949635028839111,0.39889225363731384
+text_only,Text-only,adaptllm_food,Food,17,5,0.20384917915987888,adaptllm_food,1,0.0,0.2624526023864746,0.8998751640319824,0.39347049593925476
+text_only,Text-only,adaptllm_food,Food,17,6,0.20371631873592133,adaptllm_food,1,0.0,0.3053702116012573,0.9024370312690735,0.393800288438797
+text_only,Text-only,adaptllm_food,Food,17,7,0.2051731239084402,adaptllm_food,1,0.0,0.3108310401439667,0.9043331146240234,0.3877072334289551
+text_only,Text-only,adaptllm_food,Food,21,0,0.44116686239068487,adaptllm_food,1,0.0,0.21320630609989166,0.8423864841461182,0.15074194967746735
+text_only,Text-only,adaptllm_food,Food,21,1,0.38440493286747074,adaptllm_food,1,0.0,0.3317411541938782,0.8972437977790833,0.19314885139465332
+text_only,Text-only,adaptllm_food,Food,21,2,0.3223057617607976,adaptllm_food,1,0.0,0.3194609582424164,0.8844274282455444,0.2534559369087219
+text_only,Text-only,adaptllm_food,Food,21,3,0.2680858821563798,adaptllm_food,1,0.0,0.311294823884964,0.8758668303489685,0.28595420718193054
+text_only,Text-only,adaptllm_food,Food,21,4,0.23690829807749378,adaptllm_food,1,0.0,0.2620278000831604,0.8550801873207092,0.34152430295944214
+text_only,Text-only,adaptllm_food,Food,21,5,0.22063258977425518,adaptllm_food,1,0.0,0.23665490746498108,0.8633383512496948,0.36081892251968384
+text_only,Text-only,adaptllm_food,Food,21,6,0.22250213482189374,adaptllm_food,1,0.0,0.26642000675201416,0.8688273429870605,0.36252838373184204
+text_only,Text-only,adaptllm_food,Food,21,7,0.22479087143231707,adaptllm_food,1,0.0,0.27320733666419983,0.8740454912185669,0.34895777702331543
+text_only,Text-only,adaptllm_food,Food,26,0,0.49088444959589733,adaptllm_food,1,0.0,0.28323161602020264,0.8169496059417725,0.14535026252269745
+text_only,Text-only,adaptllm_food,Food,26,1,0.4739397465609014,adaptllm_food,1,0.0,0.3087392747402191,0.8843845725059509,0.21767941117286682
+text_only,Text-only,adaptllm_food,Food,26,2,0.3608378997216764,adaptllm_food,1,0.0,0.32008299231529236,0.8815997838973999,0.25613635778427124
+text_only,Text-only,adaptllm_food,Food,26,3,0.28334419788855436,adaptllm_food,1,0.0,0.27091318368911743,0.8714649081230164,0.30190640687942505
+text_only,Text-only,adaptllm_food,Food,26,4,0.24653290564097002,adaptllm_food,1,0.0,0.21464864909648895,0.8600931167602539,0.33744922280311584
+text_only,Text-only,adaptllm_food,Food,26,5,0.22832790185041194,adaptllm_food,1,0.0,0.26090919971466064,0.8663190007209778,0.3391402065753937
+text_only,Text-only,adaptllm_food,Food,26,6,0.2351456433791744,adaptllm_food,1,0.0,0.2998535931110382,0.8803318738937378,0.2998083233833313
+text_only,Text-only,adaptllm_food,Food,26,7,0.2511109882787902,adaptllm_food,1,0.0,0.34644919633865356,0.904417872428894,0.2301621437072754
+text_only,Text-only,adaptllm_food,Food,30,0,0.4631186762177956,adaptllm_food,1,0.0,0.33407631516456604,0.8006352186203003,0.18779894709587097
+text_only,Text-only,adaptllm_food,Food,30,1,0.44816209858583766,adaptllm_food,1,0.0,0.38644999265670776,0.8497340083122253,0.2507855296134949
+text_only,Text-only,adaptllm_food,Food,30,2,0.3209332077923161,adaptllm_food,1,0.0,0.32470813393592834,0.8389235138893127,0.3109719455242157
+text_only,Text-only,adaptllm_food,Food,30,3,0.27389223678490965,adaptllm_food,1,0.0,0.2928982973098755,0.8531634211540222,0.34714528918266296
+text_only,Text-only,adaptllm_food,Food,30,4,0.2458172266546293,adaptllm_food,1,0.0,0.23056316375732422,0.8534995317459106,0.322220116853714
+text_only,Text-only,adaptllm_food,Food,30,5,0.23488284934598758,adaptllm_food,1,0.0,0.2940416634082794,0.867952287197113,0.3114723265171051
+text_only,Text-only,adaptllm_food,Food,30,6,0.24351140582101902,adaptllm_food,1,0.0,0.39047807455062866,0.8910052180290222,0.27120211720466614
+text_only,Text-only,adaptllm_food,Food,30,7,0.2703977004445955,adaptllm_food,1,0.0,0.4907386600971222,0.9206352829933167,0.2178572565317154
+text_only,Text-only,adaptllm_food,Food,35,0,0.6362773399275548,adaptllm_food,1,0.0,0.23868632316589355,0.8576276898384094,0.18920239806175232
+text_only,Text-only,adaptllm_food,Food,35,1,0.6627313916764411,adaptllm_food,1,0.0,0.28624847531318665,0.9382501840591431,0.007400997914373875
+text_only,Text-only,adaptllm_food,Food,35,2,0.5506731650205153,adaptllm_food,1,0.0,0.1728062927722931,0.9454528093338013,0.22346311807632446
+text_only,Text-only,adaptllm_food,Food,35,3,0.46818607624003566,adaptllm_food,1,0.0,0.19434359669685364,0.9408087134361267,0.2771264612674713
+text_only,Text-only,adaptllm_food,Food,35,4,0.4449976709928009,adaptllm_food,1,0.0,0.11888717114925385,0.9449321627616882,0.24187010526657104
+text_only,Text-only,adaptllm_food,Food,35,5,0.3851060977335528,adaptllm_food,1,0.0,0.17228315770626068,0.9423595666885376,0.2443036288022995
+text_only,Text-only,adaptllm_food,Food,35,6,0.3775195720473701,adaptllm_food,1,0.0,0.19347533583641052,0.9504905939102173,0.24388471245765686
+text_only,Text-only,adaptllm_food,Food,35,7,0.4022860219221275,adaptllm_food,1,0.0,0.3291856348514557,0.9646478295326233,0.2123853713274002
+text_only,Text-only,adaptllm_biomed,Biomed,4,0,0.1942345553216067,adaptllm_biomed,1,0.05,0.1437327265739441,0.28199052810668945,0.8904063105583191
+text_only,Text-only,adaptllm_biomed,Biomed,4,1,0.1782244284893941,adaptllm_biomed,1,0.0,0.12727662920951843,0.21691395342350006,0.9250326156616211
+text_only,Text-only,adaptllm_biomed,Biomed,4,2,0.16403409326222748,adaptllm_biomed,1,0.05,0.1201927661895752,0.18413177132606506,0.9330617785453796
+text_only,Text-only,adaptllm_biomed,Biomed,4,3,0.15545158243274781,adaptllm_biomed,1,0.0,0.11724657565355301,0.1623792052268982,0.9343894720077515
+text_only,Text-only,adaptllm_biomed,Biomed,4,4,0.14052609350338602,adaptllm_biomed,1,0.0,0.11744970083236694,0.16735395789146423,0.9140743017196655
+text_only,Text-only,adaptllm_biomed,Biomed,4,5,0.13163712982127998,adaptllm_biomed,1,0.0,0.09970138221979141,0.17037327587604523,0.9163663983345032
+text_only,Text-only,adaptllm_biomed,Biomed,4,6,0.1292511437032011,adaptllm_biomed,1,0.0,0.0925268903374672,0.17009170353412628,0.9195257425308228
+text_only,Text-only,adaptllm_biomed,Biomed,4,7,0.12833654930379762,adaptllm_biomed,1,0.0,0.08212298899888992,0.18097880482673645,0.9251119494438171
+text_only,Text-only,adaptllm_biomed,Biomed,8,0,0.22847325022687326,adaptllm_biomed,1,0.0,0.21372777223587036,0.09778676182031631,0.7862440347671509
+text_only,Text-only,adaptllm_biomed,Biomed,8,1,0.22013964331967356,adaptllm_biomed,1,0.0,0.19546301662921906,0.15040913224220276,0.8898653984069824
+text_only,Text-only,adaptllm_biomed,Biomed,8,2,0.2159305338976552,adaptllm_biomed,1,0.0,0.08974230289459229,0.11858312040567398,0.9259824156761169
+text_only,Text-only,adaptllm_biomed,Biomed,8,3,0.19549928652552492,adaptllm_biomed,1,0.05,0.1572473645210266,0.07011939585208893,0.9266166687011719
+text_only,Text-only,adaptllm_biomed,Biomed,8,4,0.16252402633852994,adaptllm_biomed,1,0.0,0.1456007957458496,0.10816339403390884,0.9083658456802368
+text_only,Text-only,adaptllm_biomed,Biomed,8,5,0.1438815488977526,adaptllm_biomed,1,0.0,0.14146070182323456,0.13550136983394623,0.9064188599586487
+text_only,Text-only,adaptllm_biomed,Biomed,8,6,0.13796776492171708,adaptllm_biomed,1,0.0,0.14905321598052979,0.14393632113933563,0.910408616065979
+text_only,Text-only,adaptllm_biomed,Biomed,8,7,0.13702800821912717,adaptllm_biomed,1,0.0,0.12739305198192596,0.13691483438014984,0.9163191318511963
+text_only,Text-only,adaptllm_biomed,Biomed,13,0,0.25773634570187304,adaptllm_biomed,1,0.0,0.12358690798282623,0.2626975178718567,0.7451449036598206
+text_only,Text-only,adaptllm_biomed,Biomed,13,1,0.2483389734462211,adaptllm_biomed,1,0.0,0.08987432718276978,0.24795512855052948,0.8028821349143982
+text_only,Text-only,adaptllm_biomed,Biomed,13,2,0.20455034857532478,adaptllm_biomed,1,0.0,0.1062069907784462,0.31937068700790405,0.8621706366539001
+text_only,Text-only,adaptllm_biomed,Biomed,13,3,0.19638104728935737,adaptllm_biomed,1,0.0,0.05855154991149902,0.2651621103286743,0.8197481632232666
+text_only,Text-only,adaptllm_biomed,Biomed,13,4,0.1968209562817218,adaptllm_biomed,1,0.05,0.14377030730247498,0.2746404707431793,0.7566074728965759
+text_only,Text-only,adaptllm_biomed,Biomed,13,5,0.17545509418284364,adaptllm_biomed,1,0.05,0.15122714638710022,0.28772133588790894,0.7549509406089783
+text_only,Text-only,adaptllm_biomed,Biomed,13,6,0.16524473691420458,adaptllm_biomed,1,0.05,0.155513197183609,0.3088065981864929,0.7998870015144348
+text_only,Text-only,adaptllm_biomed,Biomed,13,7,0.15992120632063386,adaptllm_biomed,1,0.1,0.10574010759592056,0.30578064918518066,0.8273763656616211
+text_only,Text-only,adaptllm_biomed,Biomed,17,0,0.3311261258458871,adaptllm_biomed,1,0.0,0.14792954921722412,0.2526417672634125,0.8259651064872742
+text_only,Text-only,adaptllm_biomed,Biomed,17,1,0.26742694591869254,adaptllm_biomed,1,0.0,0.25666937232017517,0.3241976201534271,0.784233033657074
+text_only,Text-only,adaptllm_biomed,Biomed,17,2,0.248076215040233,adaptllm_biomed,1,0.05,0.30316799879074097,0.4051450192928314,0.8760666847229004
+text_only,Text-only,adaptllm_biomed,Biomed,17,3,0.23501043432758156,adaptllm_biomed,1,0.05,0.2584192156791687,0.36130911111831665,0.8389674425125122
+text_only,Text-only,adaptllm_biomed,Biomed,17,4,0.22556962291556037,adaptllm_biomed,1,0.1,0.233280748128891,0.3544245958328247,0.7947454452514648
+text_only,Text-only,adaptllm_biomed,Biomed,17,5,0.20212988215639638,adaptllm_biomed,1,0.05,0.25185590982437134,0.36232373118400574,0.8185292482376099
+text_only,Text-only,adaptllm_biomed,Biomed,17,6,0.19362173496617768,adaptllm_biomed,1,0.0,0.26604101061820984,0.3746010959148407,0.8431203961372375
+text_only,Text-only,adaptllm_biomed,Biomed,17,7,0.18568129433121106,adaptllm_biomed,1,0.0,0.22832712531089783,0.36813780665397644,0.8565111756324768
+text_only,Text-only,adaptllm_biomed,Biomed,21,0,0.4203281547012283,adaptllm_biomed,1,0.0,0.16757605969905853,0.20264671742916107,0.807685136795044
+text_only,Text-only,adaptllm_biomed,Biomed,21,1,0.33449627422106276,adaptllm_biomed,1,0.0,0.1668257713317871,0.24537138640880585,0.7257224321365356
+text_only,Text-only,adaptllm_biomed,Biomed,21,2,0.29602800506615273,adaptllm_biomed,1,0.0,0.2039634883403778,0.3060460388660431,0.783076822757721
+text_only,Text-only,adaptllm_biomed,Biomed,21,3,0.2782499538358644,adaptllm_biomed,1,0.0,0.18720600008964539,0.2980171740055084,0.7175206542015076
+text_only,Text-only,adaptllm_biomed,Biomed,21,4,0.263589845781374,adaptllm_biomed,1,0.05,0.19584690034389496,0.32541266083717346,0.7052842378616333
+text_only,Text-only,adaptllm_biomed,Biomed,21,5,0.22242511470112328,adaptllm_biomed,1,0.05,0.24223148822784424,0.3487622141838074,0.7188126444816589
+text_only,Text-only,adaptllm_biomed,Biomed,21,6,0.2104279466844743,adaptllm_biomed,1,0.0,0.2702389359474182,0.365736722946167,0.7555681467056274
+text_only,Text-only,adaptllm_biomed,Biomed,21,7,0.20313311711947543,adaptllm_biomed,1,0.0,0.23505645990371704,0.3593658208847046,0.7729330062866211
+text_only,Text-only,adaptllm_biomed,Biomed,26,0,0.495668669288214,adaptllm_biomed,1,0.0,0.10271551460027695,0.09749327600002289,0.8119561076164246
+text_only,Text-only,adaptllm_biomed,Biomed,26,1,0.4118001311493303,adaptllm_biomed,1,0.0,0.130655437707901,0.14861571788787842,0.7061148881912231
+text_only,Text-only,adaptllm_biomed,Biomed,26,2,0.3299108790453013,adaptllm_biomed,1,0.0,0.1193343847990036,0.23625721037387848,0.7004829049110413
+text_only,Text-only,adaptllm_biomed,Biomed,26,3,0.293759568601252,adaptllm_biomed,1,0.0,0.12485815584659576,0.25737491250038147,0.6061614751815796
+text_only,Text-only,adaptllm_biomed,Biomed,26,4,0.2721930767340465,adaptllm_biomed,1,0.0,0.17271049320697784,0.2685834765434265,0.6128935813903809
+text_only,Text-only,adaptllm_biomed,Biomed,26,5,0.22067131225997366,adaptllm_biomed,1,0.0,0.1949613094329834,0.32230716943740845,0.6207712888717651
+text_only,Text-only,adaptllm_biomed,Biomed,26,6,0.20459373413200482,adaptllm_biomed,1,0.0,0.19521066546440125,0.33114102482795715,0.6605168581008911
+text_only,Text-only,adaptllm_biomed,Biomed,26,7,0.19296106801682378,adaptllm_biomed,1,0.0,0.1895478367805481,0.30706703662872314,0.6708831191062927
+text_only,Text-only,adaptllm_biomed,Biomed,30,0,0.45439226959691215,adaptllm_biomed,1,0.1,-0.020226217806339264,0.1191365197300911,0.7030093669891357
+text_only,Text-only,adaptllm_biomed,Biomed,30,1,0.3906749508110993,adaptllm_biomed,1,0.0,0.02920445427298546,0.15993116796016693,0.6311485171318054
+text_only,Text-only,adaptllm_biomed,Biomed,30,2,0.351139548740072,adaptllm_biomed,1,0.05,0.10308551043272018,0.23092004656791687,0.5336014032363892
+text_only,Text-only,adaptllm_biomed,Biomed,30,3,0.32276712269841484,adaptllm_biomed,1,0.15,0.1520957499742508,0.23736891150474548,0.48237621784210205
+text_only,Text-only,adaptllm_biomed,Biomed,30,4,0.27423798635515517,adaptllm_biomed,1,0.3,0.1951376348733902,0.22484590113162994,0.4828539788722992
+text_only,Text-only,adaptllm_biomed,Biomed,30,5,0.22522953790867348,adaptllm_biomed,1,0.25,0.22402137517929077,0.29082953929901123,0.5084609985351562
+text_only,Text-only,adaptllm_biomed,Biomed,30,6,0.20088385079483442,adaptllm_biomed,1,0.15,0.2276608645915985,0.32525622844696045,0.5627554059028625
+text_only,Text-only,adaptllm_biomed,Biomed,30,7,0.17894984854280427,adaptllm_biomed,1,0.1,0.25774848461151123,0.34872570633888245,0.5979594588279724
+text_only,Text-only,adaptllm_biomed,Biomed,35,0,0.6041551796660817,adaptllm_biomed,1,0.25,0.19034378230571747,-0.03898338973522186,0.7301204800605774
+text_only,Text-only,adaptllm_biomed,Biomed,35,1,0.4514611164176357,adaptllm_biomed,1,0.0,0.25554659962654114,0.1901242733001709,0.6069905161857605
+text_only,Text-only,adaptllm_biomed,Biomed,35,2,0.43075432940311126,adaptllm_biomed,1,0.05,0.25795724987983704,0.143650621175766,0.5176496505737305
+text_only,Text-only,adaptllm_biomed,Biomed,35,3,0.47363195846390793,adaptllm_biomed,1,0.05,0.25676244497299194,0.28936126828193665,0.3991072177886963
+text_only,Text-only,adaptllm_biomed,Biomed,35,4,0.42974751967356395,adaptllm_biomed,1,0.0,0.3393482267856598,0.3464486300945282,0.5321618914604187
+text_only,Text-only,adaptllm_biomed,Biomed,35,5,0.3914925397495502,adaptllm_biomed,1,0.0,0.318246066570282,0.3709964156150818,0.6214025616645813
+text_only,Text-only,adaptllm_biomed,Biomed,35,6,0.3753279395033797,adaptllm_biomed,1,0.0,0.2949354350566864,0.3859477639198303,0.7170808911323547
+text_only,Text-only,adaptllm_biomed,Biomed,35,7,0.3691848812345813,adaptllm_biomed,1,0.0,0.3269818425178528,0.3963909447193146,0.766653835773468
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,4,0,0.21863812381300515,adaptllm_remote_sensing,1,0.05,0.9899953603744507,0.04660339653491974,0.1293407380580902
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,4,1,0.18826658804696791,adaptllm_remote_sensing,1,0.0,0.9894624352455139,0.08169317245483398,0.17049580812454224
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,4,2,0.1822694236830498,adaptllm_remote_sensing,1,0.0,0.9930136203765869,-0.01600731909275055,0.1419682800769806
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,4,3,0.18115316039895496,adaptllm_remote_sensing,1,0.0,0.9921032190322876,-0.052796412259340286,0.1290009617805481
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,4,4,0.19973167426742583,adaptllm_remote_sensing,1,0.0,0.9951651692390442,-0.047482170164585114,0.15266633033752441
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,4,5,0.16727531410203883,adaptllm_remote_sensing,1,0.0,0.993941068649292,-0.0644344836473465,0.11603495478630066
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,4,6,0.16393582256469647,adaptllm_remote_sensing,1,0.0,0.9947370290756226,-0.043539997190237045,0.108385369181633
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,4,7,0.14887639092815372,adaptllm_remote_sensing,1,0.0,0.993607223033905,-0.019688179716467857,0.10056721419095993
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,8,0,0.3183103555356699,adaptllm_remote_sensing,1,0.0,0.9721750020980835,0.003179691033437848,0.1658615618944168
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,8,1,0.26475895571036984,adaptllm_remote_sensing,1,0.0,0.9826568365097046,0.08751737326383591,0.18028739094734192
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,8,2,0.282831947203528,adaptllm_remote_sensing,1,0.0,0.9913774132728577,0.09584806859493256,0.06305209547281265
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,8,3,0.2357382280243635,adaptllm_remote_sensing,1,0.0,0.9891278743743896,-0.018567178398370743,0.13624347746372223
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,8,4,0.26930814706804773,adaptllm_remote_sensing,1,0.0,0.9919310808181763,-0.06130268797278404,0.136529341340065
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,8,5,0.2367312820613197,adaptllm_remote_sensing,1,0.0,0.9927273988723755,-0.0454067662358284,0.135015606880188
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,8,6,0.20798274692523824,adaptllm_remote_sensing,1,0.0,0.9927529096603394,-0.07137472182512283,0.14400069415569305
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,8,7,0.18893217267669216,adaptllm_remote_sensing,1,0.0,0.9913169145584106,-0.06466451287269592,0.12620049715042114
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,13,0,0.36661440563513753,adaptllm_remote_sensing,1,0.0,0.9581621885299683,0.1023959070444107,0.14151868224143982
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,13,1,0.38156797484469884,adaptllm_remote_sensing,1,0.0,0.9667537808418274,0.12818358838558197,0.032435931265354156
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,13,2,0.34690738823519984,adaptllm_remote_sensing,1,0.0,0.9759459495544434,0.11795677989721298,0.05714299529790878
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,13,3,0.36464307855090433,adaptllm_remote_sensing,1,0.0,0.9591174125671387,0.031035862863063812,0.09661514312028885
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,13,4,0.3244988819190778,adaptllm_remote_sensing,1,0.0,0.974663496017456,0.02875339426100254,0.19085067510604858
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,13,5,0.3073578575425805,adaptllm_remote_sensing,1,0.0,0.9772259593009949,0.03258390352129936,0.18809428811073303
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,13,6,0.2923884138342424,adaptllm_remote_sensing,1,0.0,0.9762453436851501,0.028871100395917892,0.1744808554649353
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,13,7,0.279247044067207,adaptllm_remote_sensing,1,0.0,0.9746192693710327,0.006787312217056751,0.13263367116451263
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,17,0,0.39342726228522035,adaptllm_remote_sensing,1,0.0,0.9355806112289429,0.18701723217964172,0.1598445028066635
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,17,1,0.3610964249692477,adaptllm_remote_sensing,1,0.0,0.9497837424278259,0.3366493582725525,0.21235036849975586
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,17,2,0.3566888915686239,adaptllm_remote_sensing,1,0.0,0.9600117802619934,0.29228922724723816,0.25368231534957886
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,17,3,0.33717862658694175,adaptllm_remote_sensing,1,0.0,0.9372466802597046,0.24333596229553223,0.270990788936615
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,17,4,0.314675927971383,adaptllm_remote_sensing,1,0.0,0.9555326700210571,0.20735999941825867,0.30490827560424805
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,17,5,0.30777083555317564,adaptllm_remote_sensing,1,0.0,0.9631969928741455,0.19446539878845215,0.2948938310146332
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,17,6,0.287127065407953,adaptllm_remote_sensing,1,0.0,0.956196129322052,0.22694432735443115,0.2898429334163666
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,17,7,0.2649192725495293,adaptllm_remote_sensing,1,0.0,0.9513136148452759,0.22999264299869537,0.27523353695869446
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,21,0,0.4206836709973641,adaptllm_remote_sensing,1,0.0,0.896490752696991,0.25873830914497375,0.16638724505901337
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,21,1,0.36911524541506235,adaptllm_remote_sensing,1,0.0,0.9162908792495728,0.31952306628227234,0.17253153026103973
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,21,2,0.3496856401128733,adaptllm_remote_sensing,1,0.0,0.9277257323265076,0.2828535735607147,0.20012569427490234
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,21,3,0.33939571277256936,adaptllm_remote_sensing,1,0.0,0.8865965008735657,0.2614763677120209,0.2282169759273529
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,21,4,0.317486525082171,adaptllm_remote_sensing,1,0.0,0.9060974717140198,0.19589173793792725,0.2591240108013153
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,21,5,0.2960140478050542,adaptllm_remote_sensing,1,0.0,0.9136712551116943,0.19419999420642853,0.26435208320617676
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,21,6,0.28024116737034754,adaptllm_remote_sensing,1,0.0,0.9034619927406311,0.204635351896286,0.26739680767059326
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,21,7,0.25793892816964403,adaptllm_remote_sensing,1,0.0,0.9047936797142029,0.2167215794324875,0.25905346870422363
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,26,0,0.44212196457603326,adaptllm_remote_sensing,1,0.0,0.8421270847320557,0.2631896138191223,0.1443764716386795
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,26,1,0.35268389715113796,adaptllm_remote_sensing,1,0.0,0.8706628084182739,0.3228152394294739,0.17000865936279297
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,26,2,0.3474620533468194,adaptllm_remote_sensing,1,0.0,0.8906130790710449,0.38196954131126404,0.1345495730638504
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,26,3,0.3324693150417699,adaptllm_remote_sensing,1,0.0,0.8792822957038879,0.30768072605133057,0.1947900652885437
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,26,4,0.34301686473509246,adaptllm_remote_sensing,1,0.05,0.8782674670219421,0.254194974899292,0.20265772938728333
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,26,5,0.3213307783335078,adaptllm_remote_sensing,1,0.0,0.8867908716201782,0.30462169647216797,0.17843970656394958
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,26,6,0.3063454412701668,adaptllm_remote_sensing,1,0.0,0.8880149126052856,0.34242209792137146,0.1547790765762329
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,26,7,0.2949155241127963,adaptllm_remote_sensing,1,0.0,0.9018775820732117,0.3882865905761719,0.14604289829730988
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,30,0,0.5115114787794626,adaptllm_remote_sensing,1,0.0,0.8705986738204956,0.37766963243484497,0.006510280538350344
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,30,1,0.4425716428739031,adaptllm_remote_sensing,1,0.0,0.9070321321487427,0.47156837582588196,0.08755720406770706
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,30,2,0.4540070560041026,adaptllm_remote_sensing,1,0.0,0.9211646318435669,0.44015395641326904,0.18800978362560272
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,30,3,0.4238313627478245,adaptllm_remote_sensing,1,0.0,0.9379606246948242,0.3832538425922394,0.24793794751167297
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,30,4,0.4528523639101447,adaptllm_remote_sensing,1,0.0,0.9271471500396729,0.3247016370296478,0.24280506372451782
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,30,5,0.4340355193908616,adaptllm_remote_sensing,1,0.0,0.9281356334686279,0.37363433837890625,0.1806962788105011
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,30,6,0.40632955482844774,adaptllm_remote_sensing,1,0.0,0.9316250085830688,0.4691691994667053,0.15047088265419006
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,30,7,0.38227531754757527,adaptllm_remote_sensing,1,0.0,0.9476165771484375,0.5536065101623535,0.1354338824748993
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,35,0,0.5660513609684428,adaptllm_remote_sensing,1,0.0,0.8580952882766724,-0.028457682579755783,0.17071391642093658
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,35,1,0.460087338042389,adaptllm_remote_sensing,1,0.0,0.9091391563415527,0.1607765406370163,0.10203623026609421
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,35,2,0.4434401287830906,adaptllm_remote_sensing,1,0.0,0.9211747646331787,0.12272882461547852,0.11071357876062393
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,35,3,0.3866335808916887,adaptllm_remote_sensing,1,0.0,0.9307283759117126,0.15605103969573975,0.09195675700902939
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,35,4,0.39571997751273624,adaptllm_remote_sensing,1,0.0,0.9205600023269653,0.09933499991893768,0.0646728128194809
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,35,5,0.434028103734566,adaptllm_remote_sensing,1,0.0,0.9112861156463623,0.20720544457435608,0.010691250674426556
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,35,6,0.41876756976961466,adaptllm_remote_sensing,1,0.0,0.9068518877029419,0.19470712542533875,-0.008259572088718414
+blank_image,Blank Image,adaptllm_remote_sensing,Remote Sensing,35,7,0.40425361614070104,adaptllm_remote_sensing,1,0.0,0.9398052096366882,0.3404909372329712,0.002087203785777092
+blank_image,Blank Image,adaptllm_food,Food,4,0,0.234550130215268,adaptllm_food,1,0.0,0.08585164695978165,0.9762141704559326,0.2360050082206726
+blank_image,Blank Image,adaptllm_food,Food,4,1,0.1895239784950198,adaptllm_food,1,0.0,0.14490877091884613,0.9780312776565552,0.21678504347801208
+blank_image,Blank Image,adaptllm_food,Food,4,2,0.1769057685340567,adaptllm_food,1,0.0,0.04423119127750397,0.9794021844863892,0.20177970826625824
+blank_image,Blank Image,adaptllm_food,Food,4,3,0.15899609880958546,adaptllm_food,1,0.0,0.004823475144803524,0.9790825247764587,0.19274400174617767
+blank_image,Blank Image,adaptllm_food,Food,4,4,0.15171632478310043,adaptllm_food,1,0.0,-9.934185072779655e-05,0.9787707924842834,0.22628264129161835
+blank_image,Blank Image,adaptllm_food,Food,4,5,0.1451021262864026,adaptllm_food,1,0.0,-0.01591876894235611,0.9798745512962341,0.23907244205474854
+blank_image,Blank Image,adaptllm_food,Food,4,6,0.14189127450280187,adaptllm_food,1,0.0,0.0058182538487017155,0.9804385304450989,0.24681036174297333
+blank_image,Blank Image,adaptllm_food,Food,4,7,0.13987546106006585,adaptllm_food,1,0.0,0.030149873346090317,0.9807359576225281,0.25548988580703735
+blank_image,Blank Image,adaptllm_food,Food,8,0,0.22988968010688093,adaptllm_food,1,0.0,0.07147632539272308,0.9470771551132202,0.14254440367221832
+blank_image,Blank Image,adaptllm_food,Food,8,1,0.19631568296739313,adaptllm_food,1,0.0,0.1820085346698761,0.9608442187309265,0.15589378774166107
+blank_image,Blank Image,adaptllm_food,Food,8,2,0.18285565288354663,adaptllm_food,1,0.0,0.17702993750572205,0.962599515914917,0.1377635896205902
+blank_image,Blank Image,adaptllm_food,Food,8,3,0.15617301723852733,adaptllm_food,1,0.0,0.08116518706083298,0.9538812637329102,0.10665196925401688
+blank_image,Blank Image,adaptllm_food,Food,8,4,0.14448496107478132,adaptllm_food,1,0.0,0.005986499600112438,0.9512907862663269,0.1476772427558899
+blank_image,Blank Image,adaptllm_food,Food,8,5,0.14038074275448345,adaptllm_food,1,0.0,0.00854830164462328,0.9535956382751465,0.1870177686214447
+blank_image,Blank Image,adaptllm_food,Food,8,6,0.14103325041140846,adaptllm_food,1,0.0,-0.009324075654149055,0.9588391184806824,0.1992712765932083
+blank_image,Blank Image,adaptllm_food,Food,8,7,0.14128327321431325,adaptllm_food,1,0.0,-0.010903781279921532,0.9636681079864502,0.18857495486736298
+blank_image,Blank Image,adaptllm_food,Food,13,0,0.26797047289467335,adaptllm_food,1,0.0,0.14861291646957397,0.9242734909057617,0.32411032915115356
+blank_image,Blank Image,adaptllm_food,Food,13,1,0.23706707348097888,adaptllm_food,1,0.0,0.2040950357913971,0.9323796033859253,0.19790160655975342
+blank_image,Blank Image,adaptllm_food,Food,13,2,0.21070234208951966,adaptllm_food,1,0.0,0.17800533771514893,0.9353618621826172,0.2780739665031433
+blank_image,Blank Image,adaptllm_food,Food,13,3,0.19493328239246965,adaptllm_food,1,0.0,0.11048409342765808,0.9321492314338684,0.27675074338912964
+blank_image,Blank Image,adaptllm_food,Food,13,4,0.1849750774161442,adaptllm_food,1,0.0,0.09454530477523804,0.9312021732330322,0.31753009557724
+blank_image,Blank Image,adaptllm_food,Food,13,5,0.17974056799073942,adaptllm_food,1,0.0,0.08621258288621902,0.935920774936676,0.3152187764644623
+blank_image,Blank Image,adaptllm_food,Food,13,6,0.17893974376439928,adaptllm_food,1,0.0,0.08113798499107361,0.9415194988250732,0.3236157298088074
+blank_image,Blank Image,adaptllm_food,Food,13,7,0.17886416419693665,adaptllm_food,1,0.0,0.06482980400323868,0.9453830122947693,0.3181319832801819
+blank_image,Blank Image,adaptllm_food,Food,17,0,0.3074882471542039,adaptllm_food,1,0.0,0.19953516125679016,0.9096819758415222,0.27075305581092834
+blank_image,Blank Image,adaptllm_food,Food,17,1,0.29395778277366585,adaptllm_food,1,0.0,0.41028180718421936,0.9317453503608704,0.2611589729785919
+blank_image,Blank Image,adaptllm_food,Food,17,2,0.2598667843302324,adaptllm_food,1,0.0,0.3555353283882141,0.9333683252334595,0.37402063608169556
+blank_image,Blank Image,adaptllm_food,Food,17,3,0.235636345239348,adaptllm_food,1,0.0,0.3264828026294708,0.9254347681999207,0.3818216323852539
+blank_image,Blank Image,adaptllm_food,Food,17,4,0.21379603181508364,adaptllm_food,1,0.0,0.27557021379470825,0.9187092781066895,0.4112469553947449
+blank_image,Blank Image,adaptllm_food,Food,17,5,0.2058874528176556,adaptllm_food,1,0.0,0.25132638216018677,0.9224767088890076,0.4045090973377228
+blank_image,Blank Image,adaptllm_food,Food,17,6,0.20572985145679817,adaptllm_food,1,0.0,0.2930222451686859,0.9260395169258118,0.40702059864997864
+blank_image,Blank Image,adaptllm_food,Food,17,7,0.20702411044521155,adaptllm_food,1,0.0,0.30297157168388367,0.9283488988876343,0.3992712199687958
+blank_image,Blank Image,adaptllm_food,Food,21,0,0.41846571268270377,adaptllm_food,1,0.0,0.22304724156856537,0.9042017459869385,0.1628994196653366
+blank_image,Blank Image,adaptllm_food,Food,21,1,0.3702857653846916,adaptllm_food,1,0.0,0.33039265871047974,0.9336652159690857,0.22253209352493286
+blank_image,Blank Image,adaptllm_food,Food,21,2,0.311228340130125,adaptllm_food,1,0.0,0.3094376027584076,0.9258251786231995,0.2832532227039337
+blank_image,Blank Image,adaptllm_food,Food,21,3,0.260396322143219,adaptllm_food,1,0.0,0.3000068664550781,0.9164257049560547,0.31684282422065735
+blank_image,Blank Image,adaptllm_food,Food,21,4,0.23209946753321695,adaptllm_food,1,0.0,0.2506963908672333,0.9032909274101257,0.3688851296901703
+blank_image,Blank Image,adaptllm_food,Food,21,5,0.21869148495325594,adaptllm_food,1,0.0,0.2301996648311615,0.9080142974853516,0.3800942897796631
+blank_image,Blank Image,adaptllm_food,Food,21,6,0.21949101201601046,adaptllm_food,1,0.0,0.2544513940811157,0.914068341255188,0.3808072507381439
+blank_image,Blank Image,adaptllm_food,Food,21,7,0.22092740445641615,adaptllm_food,1,0.0,0.26449835300445557,0.920500636100769,0.368569940328598
+blank_image,Blank Image,adaptllm_food,Food,26,0,0.4745275616976601,adaptllm_food,1,0.0,0.2926533818244934,0.8642632961273193,0.15178611874580383
+blank_image,Blank Image,adaptllm_food,Food,26,1,0.46337558060376544,adaptllm_food,1,0.0,0.31565654277801514,0.9169918894767761,0.23304744064807892
+blank_image,Blank Image,adaptllm_food,Food,26,2,0.3526717743907409,adaptllm_food,1,0.0,0.32575199007987976,0.9108980894088745,0.284607470035553
+blank_image,Blank Image,adaptllm_food,Food,26,3,0.2759539782231421,adaptllm_food,1,0.0,0.2745697498321533,0.9042177200317383,0.32446712255477905
+blank_image,Blank Image,adaptllm_food,Food,26,4,0.24022378016427523,adaptllm_food,1,0.0,0.22381797432899475,0.8993358016014099,0.3576476275920868
+blank_image,Blank Image,adaptllm_food,Food,26,5,0.22473332777038607,adaptllm_food,1,0.0,0.26927778124809265,0.9122596383094788,0.3464645743370056
+blank_image,Blank Image,adaptllm_food,Food,26,6,0.23159287670156795,adaptllm_food,1,0.0,0.30620524287223816,0.9269289970397949,0.2971779406070709
+blank_image,Blank Image,adaptllm_food,Food,26,7,0.24867851155319579,adaptllm_food,1,0.0,0.35698673129081726,0.9448387622833252,0.22143277525901794
+blank_image,Blank Image,adaptllm_food,Food,30,0,0.4496465973459005,adaptllm_food,1,0.0,0.3502095639705658,0.8403322100639343,0.1827997863292694
+blank_image,Blank Image,adaptllm_food,Food,30,1,0.4375101993810538,adaptllm_food,1,0.0,0.41179248690605164,0.8931439518928528,0.2590170204639435
+blank_image,Blank Image,adaptllm_food,Food,30,2,0.3111673929900885,adaptllm_food,1,0.0,0.3471291661262512,0.8766216039657593,0.33059802651405334
+blank_image,Blank Image,adaptllm_food,Food,30,3,0.2621973200444713,adaptllm_food,1,0.0,0.306072860956192,0.8878138065338135,0.3655669093132019
+blank_image,Blank Image,adaptllm_food,Food,30,4,0.2331766813837067,adaptllm_food,1,0.0,0.2521144151687622,0.8899392485618591,0.3441486358642578
+blank_image,Blank Image,adaptllm_food,Food,30,5,0.22505451129233928,adaptllm_food,1,0.0,0.32045143842697144,0.9144299626350403,0.32806557416915894
+blank_image,Blank Image,adaptllm_food,Food,30,6,0.23577437191049155,adaptllm_food,1,0.0,0.41848430037498474,0.9370826482772827,0.27370110154151917
+blank_image,Blank Image,adaptllm_food,Food,30,7,0.2669766829241463,adaptllm_food,1,0.0,0.5165677070617676,0.9587937593460083,0.21167975664138794
+blank_image,Blank Image,adaptllm_food,Food,35,0,0.6337175193448856,adaptllm_food,1,0.0,0.27019309997558594,0.8582462072372437,0.20651903748512268
+blank_image,Blank Image,adaptllm_food,Food,35,1,0.6360444074925417,adaptllm_food,1,0.0,0.3285852074623108,0.9408796429634094,0.0312562957406044
+blank_image,Blank Image,adaptllm_food,Food,35,2,0.5431827530877269,adaptllm_food,1,0.0,0.25176987051963806,0.946578860282898,0.2381020486354828
+blank_image,Blank Image,adaptllm_food,Food,35,3,0.4509861964130322,adaptllm_food,1,0.0,0.24673138558864594,0.950497567653656,0.28944092988967896
+blank_image,Blank Image,adaptllm_food,Food,35,4,0.41676885993855245,adaptllm_food,1,0.0,0.20145922899246216,0.9587475657463074,0.25555720925331116
+blank_image,Blank Image,adaptllm_food,Food,35,5,0.36882924994808447,adaptllm_food,1,0.0,0.24972480535507202,0.9669398069381714,0.2442978322505951
+blank_image,Blank Image,adaptllm_food,Food,35,6,0.3663736812208371,adaptllm_food,1,0.0,0.25954535603523254,0.9741213917732239,0.2428579330444336
+blank_image,Blank Image,adaptllm_food,Food,35,7,0.400800165321484,adaptllm_food,1,0.0,0.3805826008319855,0.9829308986663818,0.20563678443431854
+blank_image,Blank Image,adaptllm_biomed,Biomed,4,0,0.1889127115257214,adaptllm_biomed,1,0.05,0.138255313038826,0.24807339906692505,0.9054014086723328
+blank_image,Blank Image,adaptllm_biomed,Biomed,4,1,0.17654546240641686,adaptllm_biomed,1,0.0,0.12277813255786896,0.20180398225784302,0.9345031380653381
+blank_image,Blank Image,adaptllm_biomed,Biomed,4,2,0.16324709239373686,adaptllm_biomed,1,0.05,0.12382467091083527,0.1738714873790741,0.9404993057250977
+blank_image,Blank Image,adaptllm_biomed,Biomed,4,3,0.15387742678974045,adaptllm_biomed,1,0.0,0.11470627784729004,0.15426798164844513,0.9428249597549438
+blank_image,Blank Image,adaptllm_biomed,Biomed,4,4,0.13868088259226155,adaptllm_biomed,1,0.0,0.11883941292762756,0.16728819906711578,0.9255142211914062
+blank_image,Blank Image,adaptllm_biomed,Biomed,4,5,0.1298460989410548,adaptllm_biomed,1,0.0,0.10056526958942413,0.1747884601354599,0.9271146059036255
+blank_image,Blank Image,adaptllm_biomed,Biomed,4,6,0.12738458099817757,adaptllm_biomed,1,0.0,0.09386473894119263,0.17671659588813782,0.9300066232681274
+blank_image,Blank Image,adaptllm_biomed,Biomed,4,7,0.12685095429633372,adaptllm_biomed,1,0.0,0.08427309989929199,0.18846766650676727,0.9346427321434021
+blank_image,Blank Image,adaptllm_biomed,Biomed,8,0,0.22593406467472116,adaptllm_biomed,1,0.0,0.19517391920089722,0.10474641621112823,0.8489830493927002
+blank_image,Blank Image,adaptllm_biomed,Biomed,8,1,0.2462655587998881,adaptllm_biomed,1,0.05,0.1586875319480896,0.10491800308227539,0.9037685990333557
+blank_image,Blank Image,adaptllm_biomed,Biomed,8,2,0.2253023687619197,adaptllm_biomed,1,0.0,0.052571531385183334,0.09126021713018417,0.9407236576080322
+blank_image,Blank Image,adaptllm_biomed,Biomed,8,3,0.1995831497821766,adaptllm_biomed,1,0.05,0.11798273026943207,0.056504026055336,0.9366121888160706
+blank_image,Blank Image,adaptllm_biomed,Biomed,8,4,0.1834217499223107,adaptllm_biomed,1,0.0,0.11580318212509155,0.09498360753059387,0.8793020844459534
+blank_image,Blank Image,adaptllm_biomed,Biomed,8,5,0.1609002439289372,adaptllm_biomed,1,0.0,0.12061097472906113,0.1264326274394989,0.8776679635047913
+blank_image,Blank Image,adaptllm_biomed,Biomed,8,6,0.15186301287311652,adaptllm_biomed,1,0.0,0.12592798471450806,0.1346847265958786,0.8829442858695984
+blank_image,Blank Image,adaptllm_biomed,Biomed,8,7,0.14704157728023737,adaptllm_biomed,1,0.0,0.11191080510616302,0.13159844279289246,0.8944019079208374
+blank_image,Blank Image,adaptllm_biomed,Biomed,13,0,0.24199012993674793,adaptllm_biomed,1,0.0,0.08986213058233261,0.28929024934768677,0.8090998530387878
+blank_image,Blank Image,adaptllm_biomed,Biomed,13,1,0.28410974460615585,adaptllm_biomed,1,0.0,0.021765489131212234,0.17876645922660828,0.8514384627342224
+blank_image,Blank Image,adaptllm_biomed,Biomed,13,2,0.21413517473426755,adaptllm_biomed,1,0.0,0.0552920401096344,0.29116684198379517,0.8889127969741821
+blank_image,Blank Image,adaptllm_biomed,Biomed,13,3,0.2035201265416442,adaptllm_biomed,1,0.0,0.03533004969358444,0.24051593244075775,0.8055974841117859
+blank_image,Blank Image,adaptllm_biomed,Biomed,13,4,0.2179862909680911,adaptllm_biomed,1,0.05,0.125642791390419,0.25246500968933105,0.731357753276825
+blank_image,Blank Image,adaptllm_biomed,Biomed,13,5,0.19118794554007115,adaptllm_biomed,1,0.05,0.14356155693531036,0.2676416039466858,0.7400149703025818
+blank_image,Blank Image,adaptllm_biomed,Biomed,13,6,0.17761230562858002,adaptllm_biomed,1,0.05,0.151572585105896,0.2912144660949707,0.7957570552825928
+blank_image,Blank Image,adaptllm_biomed,Biomed,13,7,0.16901877548647926,adaptllm_biomed,1,0.1,0.10320795327425003,0.2939639687538147,0.8310551643371582
+blank_image,Blank Image,adaptllm_biomed,Biomed,17,0,0.30902818941736515,adaptllm_biomed,1,0.0,0.13762560486793518,0.2759319841861725,0.8771851062774658
+blank_image,Blank Image,adaptllm_biomed,Biomed,17,1,0.28574867097923723,adaptllm_biomed,1,0.0,0.16913262009620667,0.23871681094169617,0.8194670081138611
+blank_image,Blank Image,adaptllm_biomed,Biomed,17,2,0.248738600341388,adaptllm_biomed,1,0.05,0.24397942423820496,0.3686624765396118,0.894192099571228
+blank_image,Blank Image,adaptllm_biomed,Biomed,17,3,0.24029841269758873,adaptllm_biomed,1,0.05,0.213322713971138,0.3285118043422699,0.8226948976516724
+blank_image,Blank Image,adaptllm_biomed,Biomed,17,4,0.24267288768588358,adaptllm_biomed,1,0.1,0.19725073873996735,0.3266798257827759,0.767840564250946
+blank_image,Blank Image,adaptllm_biomed,Biomed,17,5,0.2152537195058892,adaptllm_biomed,1,0.05,0.2242216318845749,0.338961660861969,0.8023551106452942
+blank_image,Blank Image,adaptllm_biomed,Biomed,17,6,0.20430502635089323,adaptllm_biomed,1,0.05,0.25017377734184265,0.35438114404678345,0.8366366624832153
+blank_image,Blank Image,adaptllm_biomed,Biomed,17,7,0.194729346174814,adaptllm_biomed,1,0.0,0.21849647164344788,0.35050779581069946,0.8542579412460327
+blank_image,Blank Image,adaptllm_biomed,Biomed,21,0,0.40570896609626356,adaptllm_biomed,1,0.0,0.16971853375434875,0.18109363317489624,0.8518449068069458
+blank_image,Blank Image,adaptllm_biomed,Biomed,21,1,0.33811997369395136,adaptllm_biomed,1,0.0,0.12170644104480743,0.17585347592830658,0.7609120607376099
+blank_image,Blank Image,adaptllm_biomed,Biomed,21,2,0.2912379357822243,adaptllm_biomed,1,0.0,0.15640871226787567,0.25179219245910645,0.8155593872070312
+blank_image,Blank Image,adaptllm_biomed,Biomed,21,3,0.2791920486689715,adaptllm_biomed,1,0.0,0.1657179594039917,0.25586846470832825,0.71564120054245
+blank_image,Blank Image,adaptllm_biomed,Biomed,21,4,0.27120466082989486,adaptllm_biomed,1,0.05,0.17445051670074463,0.29318487644195557,0.7019585371017456
+blank_image,Blank Image,adaptllm_biomed,Biomed,21,5,0.2276909435026711,adaptllm_biomed,1,0.05,0.21880099177360535,0.32258906960487366,0.7229382991790771
+blank_image,Blank Image,adaptllm_biomed,Biomed,21,6,0.21316571799056114,adaptllm_biomed,1,0.05,0.25552159547805786,0.3432310223579407,0.7687389254570007
+blank_image,Blank Image,adaptllm_biomed,Biomed,21,7,0.204475862591755,adaptllm_biomed,1,0.0,0.2216753363609314,0.34163612127304077,0.7893686294555664
+blank_image,Blank Image,adaptllm_biomed,Biomed,26,0,0.4387815872639855,adaptllm_biomed,1,0.0,0.06820179522037506,0.05471310019493103,0.8560253977775574
+blank_image,Blank Image,adaptllm_biomed,Biomed,26,1,0.3662244003337283,adaptllm_biomed,1,0.0,0.05952504649758339,0.06134457141160965,0.7341058850288391
+blank_image,Blank Image,adaptllm_biomed,Biomed,26,2,0.3021387227876733,adaptllm_biomed,1,0.0,0.046358831226825714,0.14402401447296143,0.7641246318817139
+blank_image,Blank Image,adaptllm_biomed,Biomed,26,3,0.2753042055527541,adaptllm_biomed,1,0.0,0.07552710175514221,0.19240199029445648,0.6561011075973511
+blank_image,Blank Image,adaptllm_biomed,Biomed,26,4,0.26750910412109014,adaptllm_biomed,1,0.05,0.1259775161743164,0.22073550522327423,0.6536878347396851
+blank_image,Blank Image,adaptllm_biomed,Biomed,26,5,0.21908774433499054,adaptllm_biomed,1,0.05,0.14919054508209229,0.27211230993270874,0.664370596408844
+blank_image,Blank Image,adaptllm_biomed,Biomed,26,6,0.20200208115239543,adaptllm_biomed,1,0.05,0.15579719841480255,0.27847498655319214,0.6991602778434753
+blank_image,Blank Image,adaptllm_biomed,Biomed,26,7,0.18965789683700887,adaptllm_biomed,1,0.0,0.15587428212165833,0.25703540444374084,0.7080703973770142
+blank_image,Blank Image,adaptllm_biomed,Biomed,30,0,0.38753376615649665,adaptllm_biomed,1,0.15,-0.07714197039604187,0.05375859513878822,0.768403172492981
+blank_image,Blank Image,adaptllm_biomed,Biomed,30,1,0.3488650427341346,adaptllm_biomed,1,0.0,-0.09912876039743423,0.018129263073205948,0.6394003033638
+blank_image,Blank Image,adaptllm_biomed,Biomed,30,2,0.3060023929987263,adaptllm_biomed,1,0.15,0.02865377813577652,0.16495493054389954,0.5833573937416077
+blank_image,Blank Image,adaptllm_biomed,Biomed,30,3,0.2921214686247544,adaptllm_biomed,1,0.2,0.10425318777561188,0.20254841446876526,0.5260131359100342
+blank_image,Blank Image,adaptllm_biomed,Biomed,30,4,0.26494436033956936,adaptllm_biomed,1,0.3,0.1299361288547516,0.18602833151817322,0.5265482068061829
+blank_image,Blank Image,adaptllm_biomed,Biomed,30,5,0.23007001811943803,adaptllm_biomed,1,0.35,0.1606629192829132,0.2358340620994568,0.5555317997932434
+blank_image,Blank Image,adaptllm_biomed,Biomed,30,6,0.20899646137424474,adaptllm_biomed,1,0.25,0.17895394563674927,0.26199352741241455,0.6010398864746094
+blank_image,Blank Image,adaptllm_biomed,Biomed,30,7,0.18575584685289184,adaptllm_biomed,1,0.2,0.21715494990348816,0.29444125294685364,0.6356624960899353
+blank_image,Blank Image,adaptllm_biomed,Biomed,35,0,0.5184209484173499,adaptllm_biomed,1,0.3,0.08844098448753357,0.0892651304602623,0.7459103465080261
+blank_image,Blank Image,adaptllm_biomed,Biomed,35,1,0.39609267271273874,adaptllm_biomed,1,0.05,0.10135632753372192,0.13309377431869507,0.6880566477775574
+blank_image,Blank Image,adaptllm_biomed,Biomed,35,2,0.39079965729724475,adaptllm_biomed,1,0.0,0.2011079490184784,0.029042532667517662,0.5975483059883118
+blank_image,Blank Image,adaptllm_biomed,Biomed,35,3,0.40437980102780224,adaptllm_biomed,1,0.05,0.23518359661102295,0.25730153918266296,0.5103739500045776
+blank_image,Blank Image,adaptllm_biomed,Biomed,35,4,0.3974147463344385,adaptllm_biomed,1,0.0,0.28518617153167725,0.32489216327667236,0.6111976504325867
+blank_image,Blank Image,adaptllm_biomed,Biomed,35,5,0.380256525075393,adaptllm_biomed,1,0.0,0.2740083932876587,0.3457074463367462,0.6738203167915344
+blank_image,Blank Image,adaptllm_biomed,Biomed,35,6,0.36946131334600607,adaptllm_biomed,1,0.0,0.26131489872932434,0.35787686705589294,0.7474042177200317
+blank_image,Blank Image,adaptllm_biomed,Biomed,35,7,0.3637683154499284,adaptllm_biomed,1,0.0,0.31054505705833435,0.37246888875961304,0.7867752313613892
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,4,0,0.21369249339060992,adaptllm_remote_sensing,1,0.05,0.993008017539978,0.04429163783788681,0.1206635907292366
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,4,1,0.18233163845748288,adaptllm_remote_sensing,1,0.0,0.9920267462730408,0.07535267621278763,0.16830992698669434
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,4,2,0.17849436124052198,adaptllm_remote_sensing,1,0.0,0.9943309426307678,-0.015538744628429413,0.14009344577789307
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,4,3,0.17710300124325784,adaptllm_remote_sensing,1,0.0,0.9936347603797913,-0.0531710609793663,0.12955816090106964
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,4,4,0.19549287281463587,adaptllm_remote_sensing,1,0.0,0.9960681796073914,-0.048410892486572266,0.15166248381137848
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,4,5,0.16376160251858998,adaptllm_remote_sensing,1,0.0,0.995007336139679,-0.06416179239749908,0.11575236171483994
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,4,6,0.1610888040514107,adaptllm_remote_sensing,1,0.0,0.9957195520401001,-0.042649365961551666,0.1093507707118988
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,4,7,0.14696148947201326,adaptllm_remote_sensing,1,0.0,0.9942957758903503,-0.02016375958919525,0.10170146077871323
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,8,0,0.29802060318738466,adaptllm_remote_sensing,1,0.0,0.9821169972419739,0.024868635460734367,0.16013814508914948
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,8,1,0.2494755788446717,adaptllm_remote_sensing,1,0.0,0.9882731437683105,0.09120143949985504,0.18092601001262665
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,8,2,0.27200614320156563,adaptllm_remote_sensing,1,0.0,0.9931226372718811,0.10269887745380402,0.05343479663133621
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,8,3,0.22454088873200267,adaptllm_remote_sensing,1,0.0,0.991977870464325,-0.00987686775624752,0.13379693031311035
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,8,4,0.2605947095865482,adaptllm_remote_sensing,1,0.0,0.9945940375328064,-0.0568072684109211,0.13672903180122375
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,8,5,0.2306184228011669,adaptllm_remote_sensing,1,0.0,0.9950032234191895,-0.03737311065196991,0.13329575955867767
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,8,6,0.2029257704197785,adaptllm_remote_sensing,1,0.0,0.9945630431175232,-0.06539074331521988,0.14422887563705444
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,8,7,0.18357332568723722,adaptllm_remote_sensing,1,0.0,0.9928535223007202,-0.06038225442171097,0.12465281784534454
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,13,0,0.36501837328365494,adaptllm_remote_sensing,1,0.0,0.9735702276229858,0.10612518340349197,0.1388295590877533
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,13,1,0.38133727811963114,adaptllm_remote_sensing,1,0.0,0.9770650863647461,0.12291842699050903,0.03570391982793808
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,13,2,0.3481975241453512,adaptllm_remote_sensing,1,0.0,0.9837790727615356,0.1133953407406807,0.05893094837665558
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,13,3,0.3578912193162557,adaptllm_remote_sensing,1,0.0,0.9739226698875427,0.024947654455900192,0.10092537850141525
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,13,4,0.3225010346883117,adaptllm_remote_sensing,1,0.0,0.9826900959014893,0.01638185977935791,0.19380229711532593
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,13,5,0.3067837615561248,adaptllm_remote_sensing,1,0.0,0.9846063852310181,0.018849452957510948,0.18703004717826843
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,13,6,0.29510820825529716,adaptllm_remote_sensing,1,0.0,0.983672022819519,0.013643527403473854,0.1742057204246521
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,13,7,0.2816027771608266,adaptllm_remote_sensing,1,0.0,0.9825257062911987,-0.011496199294924736,0.12871544063091278
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,17,0,0.38171934806460084,adaptllm_remote_sensing,1,0.0,0.9522556066513062,0.17519405484199524,0.1585826575756073
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,17,1,0.3554328985136123,adaptllm_remote_sensing,1,0.0,0.9624620676040649,0.32853445410728455,0.21698394417762756
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,17,2,0.35113162630029926,adaptllm_remote_sensing,1,0.0,0.9738635420799255,0.2834484577178955,0.25454673171043396
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,17,3,0.32729716969193967,adaptllm_remote_sensing,1,0.0,0.9593586325645447,0.23584643006324768,0.2768409252166748
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,17,4,0.3068171712640381,adaptllm_remote_sensing,1,0.0,0.9705296754837036,0.19397643208503723,0.30823150277137756
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,17,5,0.3014888127197305,adaptllm_remote_sensing,1,0.0,0.9762882590293884,0.1772879958152771,0.2918916344642639
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,17,6,0.28350988985305997,adaptllm_remote_sensing,1,0.0,0.9721336960792542,0.2105674147605896,0.2876487970352173
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,17,7,0.2616328798701017,adaptllm_remote_sensing,1,0.0,0.969050943851471,0.2122740000486374,0.2706180810928345
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,21,0,0.4138477359103868,adaptllm_remote_sensing,1,0.0,0.9194760322570801,0.1964322030544281,0.1558181643486023
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,21,1,0.36010021808488163,adaptllm_remote_sensing,1,0.0,0.9332735538482666,0.27469199895858765,0.1805141419172287
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,21,2,0.3459716365606494,adaptllm_remote_sensing,1,0.0,0.94744873046875,0.2506101131439209,0.1903243362903595
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,21,3,0.3227615058852096,adaptllm_remote_sensing,1,0.0,0.9137986898422241,0.22533077001571655,0.2263314127922058
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,21,4,0.3043797695392576,adaptllm_remote_sensing,1,0.0,0.9312264919281006,0.1725534200668335,0.25364384055137634
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,21,5,0.28934698861884556,adaptllm_remote_sensing,1,0.0,0.9282604455947876,0.16481469571590424,0.25284963846206665
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,21,6,0.27289029069509735,adaptllm_remote_sensing,1,0.0,0.9221422672271729,0.17875443398952484,0.25622737407684326
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,21,7,0.2529713207697203,adaptllm_remote_sensing,1,0.0,0.9253547191619873,0.1854221522808075,0.24273520708084106
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,26,0,0.4287291806967546,adaptllm_remote_sensing,1,0.0,0.8937240242958069,0.2981952726840973,0.06994594633579254
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,26,1,0.3519407975066823,adaptllm_remote_sensing,1,0.0,0.904930830001831,0.31942218542099,0.13940632343292236
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,26,2,0.34551939923645747,adaptllm_remote_sensing,1,0.0,0.9331137537956238,0.36043521761894226,0.09277009963989258
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,26,3,0.3275615540821357,adaptllm_remote_sensing,1,0.0,0.9267873167991638,0.2917354106903076,0.17038482427597046
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,26,4,0.3266925143719077,adaptllm_remote_sensing,1,0.0,0.922459065914154,0.23246055841445923,0.16564631462097168
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,26,5,0.3168131748876276,adaptllm_remote_sensing,1,0.0,0.9170529246330261,0.27879247069358826,0.1515892744064331
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,26,6,0.3062964005155845,adaptllm_remote_sensing,1,0.0,0.9269033670425415,0.3247935175895691,0.1405629813671112
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,26,7,0.29649330340053803,adaptllm_remote_sensing,1,0.0,0.9344347715377808,0.3713597059249878,0.12142975628376007
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,30,0,0.5626345277808181,adaptllm_remote_sensing,1,0.0,0.8892927765846252,0.41554325819015503,0.022452842444181442
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,30,1,0.47946429808390595,adaptllm_remote_sensing,1,0.0,0.9217588305473328,0.49133580923080444,0.08844649791717529
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,30,2,0.4797253219150545,adaptllm_remote_sensing,1,0.0,0.942266047000885,0.4352983236312866,0.18698540329933167
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,30,3,0.45156144368837425,adaptllm_remote_sensing,1,0.0,0.9537152051925659,0.38540658354759216,0.263682097196579
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,30,4,0.4671168424762806,adaptllm_remote_sensing,1,0.0,0.945578396320343,0.3138136863708496,0.23806117475032806
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,30,5,0.4482725059674806,adaptllm_remote_sensing,1,0.0,0.9399787187576294,0.3654860854148865,0.17383316159248352
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,30,6,0.4188851487809796,adaptllm_remote_sensing,1,0.0,0.9447600245475769,0.4685130715370178,0.1468161642551422
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,30,7,0.39475030718752413,adaptllm_remote_sensing,1,0.0,0.9591035842895508,0.5570637583732605,0.12901662290096283
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,35,0,0.6356713963556339,adaptllm_remote_sensing,1,0.0,0.8327686786651611,0.029670976102352142,0.17829331755638123
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,35,1,0.512826865742491,adaptllm_remote_sensing,1,0.0,0.892155647277832,0.21566101908683777,0.09992314130067825
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,35,2,0.48584955213141023,adaptllm_remote_sensing,1,0.0,0.9096091985702515,0.1524185836315155,0.09963472187519073
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,35,3,0.4387714887219817,adaptllm_remote_sensing,1,0.0,0.9373760223388672,0.1783592402935028,0.08626807481050491
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,35,4,0.42634820720644917,adaptllm_remote_sensing,1,0.0,0.9208763837814331,0.10105682164430618,0.05468643084168434
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,35,5,0.451026777609169,adaptllm_remote_sensing,1,0.0,0.8994032144546509,0.18295785784721375,-0.008859530091285706
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,35,6,0.4392332080389401,adaptllm_remote_sensing,1,0.0,0.9077008962631226,0.199199378490448,-0.014914937317371368
+gaussian_noise,Gaussian Noise,adaptllm_remote_sensing,Remote Sensing,35,7,0.42092671368114415,adaptllm_remote_sensing,1,0.0,0.941696286201477,0.33106404542922974,-0.0032133907079696655
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,4,0,0.22313067575638348,adaptllm_food,1,0.0,0.05586324632167816,0.9812135696411133,0.24503931403160095
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,4,1,0.1836722364306972,adaptllm_food,1,0.0,0.11293914169073105,0.981427788734436,0.21523377299308777
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,4,2,0.17322838466299045,adaptllm_food,1,0.0,0.014053788036108017,0.98298579454422,0.19442833960056305
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,4,3,0.1575817509130426,adaptllm_food,1,0.0,-0.027700144797563553,0.9823454022407532,0.1872461438179016
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,4,4,0.15119323770485682,adaptllm_food,1,0.0,-0.027782686054706573,0.9822566509246826,0.22033268213272095
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,4,5,0.14472384652815531,adaptllm_food,1,0.0,-0.044025614857673645,0.9826982617378235,0.23326367139816284
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,4,6,0.14158908971387885,adaptllm_food,1,0.0,-0.02268974483013153,0.9830160737037659,0.24137523770332336
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,4,7,0.13932480453939736,adaptllm_food,1,0.0,0.0006033810786902905,0.9835334420204163,0.2509508728981018
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,8,0,0.21994946132019133,adaptllm_food,1,0.0,0.03070344217121601,0.9539968967437744,0.1329095959663391
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,8,1,0.18879942998244093,adaptllm_food,1,0.0,0.12806986272335052,0.9663663506507874,0.14291782677173615
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,8,2,0.17674055071739922,adaptllm_food,1,0.0,0.12127181142568588,0.9689622521400452,0.12857705354690552
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,8,3,0.1527907667101095,adaptllm_food,1,0.0,0.012236712500452995,0.9636545181274414,0.09661788493394852
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,8,4,0.1428696200608718,adaptllm_food,1,0.0,-0.04692531004548073,0.9586865901947021,0.13934248685836792
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,8,5,0.13963865489846247,adaptllm_food,1,0.0,-0.03914828225970268,0.9592854380607605,0.17999020218849182
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,8,6,0.14026657658508354,adaptllm_food,1,0.0,-0.057452112436294556,0.9631599187850952,0.19336988031864166
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,8,7,0.1405147996974823,adaptllm_food,1,0.0,-0.05946841835975647,0.9673064947128296,0.18402430415153503
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,13,0,0.2598361366160722,adaptllm_food,1,0.0,0.13748271763324738,0.9472413063049316,0.3055661618709564
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,13,1,0.22952645903187432,adaptllm_food,1,0.0,0.21163588762283325,0.9446948766708374,0.18895310163497925
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,13,2,0.205467032776258,adaptllm_food,1,0.0,0.18266049027442932,0.9537410736083984,0.280257910490036
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,13,3,0.19234425737309285,adaptllm_food,1,0.0,0.11748269945383072,0.9472402930259705,0.26324644684791565
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,13,4,0.1845967999955112,adaptllm_food,1,0.0,0.09138686954975128,0.9454168081283569,0.3036101758480072
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,13,5,0.179581019979006,adaptllm_food,1,0.0,0.09253482520580292,0.9498206377029419,0.29769378900527954
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,13,6,0.17829286987339454,adaptllm_food,1,0.0,0.08969665318727493,0.9549753665924072,0.30881813168525696
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,13,7,0.17858793065333123,adaptllm_food,1,0.0,0.07212473452091217,0.9590659141540527,0.30460235476493835
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,17,0,0.2998004558254216,adaptllm_food,1,0.0,0.18647819757461548,0.9439430236816406,0.2724970877170563
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,17,1,0.2866319823576407,adaptllm_food,1,0.0,0.4035651981830597,0.9535370469093323,0.26625290513038635
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,17,2,0.25217610751233294,adaptllm_food,1,0.0,0.33636292815208435,0.9591271877288818,0.37556928396224976
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,17,3,0.23020996667110025,adaptllm_food,1,0.0,0.29927754402160645,0.9519505500793457,0.37212347984313965
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,17,4,0.21032063295073863,adaptllm_food,1,0.0,0.2501189708709717,0.9477314949035645,0.40194594860076904
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,17,5,0.20371638802019024,adaptllm_food,1,0.0,0.22887469828128815,0.9499902725219727,0.3930247128009796
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,17,6,0.2026141247803338,adaptllm_food,1,0.0,0.2700907588005066,0.9521951079368591,0.3982451856136322
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,17,7,0.20372361529360977,adaptllm_food,1,0.0,0.28244367241859436,0.9534215331077576,0.3908167779445648
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,21,0,0.3927019063550442,adaptllm_food,1,0.0,0.21948027610778809,0.9385070204734802,0.17000435292720795
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,21,1,0.35256847197090097,adaptllm_food,1,0.0,0.32249391078948975,0.95534348487854,0.22173191606998444
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,21,2,0.2976545252363559,adaptllm_food,1,0.0,0.2906566858291626,0.9509764313697815,0.2837229073047638
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,21,3,0.2546474816249565,adaptllm_food,1,0.0,0.27132683992385864,0.9409981966018677,0.3110581934452057
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,21,4,0.2294644528402156,adaptllm_food,1,0.0,0.21884632110595703,0.9325879216194153,0.35741379857063293
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,21,5,0.2173962646437977,adaptllm_food,1,0.0,0.20626799762248993,0.9344338774681091,0.36805403232574463
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,21,6,0.2166208688563373,adaptllm_food,1,0.0,0.22545161843299866,0.9383739233016968,0.37168556451797485
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,21,7,0.21753149232993702,adaptllm_food,1,0.0,0.2335466891527176,0.9433313012123108,0.36035075783729553
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,26,0,0.4485255013646414,adaptllm_food,1,0.0,0.28465041518211365,0.9226506948471069,0.14595581591129303
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,26,1,0.4458261325460833,adaptllm_food,1,0.0,0.2993856370449066,0.9515002369880676,0.22669768333435059
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,26,2,0.3399994579104486,adaptllm_food,1,0.0,0.3062482476234436,0.945083498954773,0.2811354398727417
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,26,3,0.2685191214464436,adaptllm_food,1,0.0,0.23785388469696045,0.9337851405143738,0.32009732723236084
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,26,4,0.23729557182291394,adaptllm_food,1,0.0,0.1894756555557251,0.9280145168304443,0.34851136803627014
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,26,5,0.2226436794250912,adaptllm_food,1,0.0,0.2353515774011612,0.9351671934127808,0.33656740188598633
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,26,6,0.22774453125863994,adaptllm_food,1,0.0,0.26600387692451477,0.9456771016120911,0.2865690588951111
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,26,7,0.2440259395547208,adaptllm_food,1,0.0,0.31883135437965393,0.9578533172607422,0.20864731073379517
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,30,0,0.4370965774432757,adaptllm_food,1,0.0,0.36966630816459656,0.8897600173950195,0.2098366618156433
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,30,1,0.42888915093246704,adaptllm_food,1,0.0,0.417903870344162,0.9274002313613892,0.29054656624794006
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,30,2,0.3047512822520194,adaptllm_food,1,0.0,0.3473281264305115,0.9031651020050049,0.36974722146987915
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,30,3,0.2577735511242968,adaptllm_food,1,0.0,0.28986597061157227,0.9121651649475098,0.3982531428337097
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,30,4,0.231942688820283,adaptllm_food,1,0.0,0.24009987711906433,0.9091750383377075,0.3753793239593506
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,30,5,0.22359348332441475,adaptllm_food,1,0.0,0.30737441778182983,0.9299907684326172,0.35596561431884766
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,30,6,0.2293956418749486,adaptllm_food,1,0.0,0.40315282344818115,0.9481261968612671,0.29735034704208374
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,30,7,0.25917237485773026,adaptllm_food,1,0.0,0.5017796754837036,0.967513382434845,0.23016270995140076
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,35,0,0.640522339635201,adaptllm_food,1,0.0,0.2248542755842209,0.8784551024436951,0.21461515128612518
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,35,1,0.6275649179667935,adaptllm_food,1,0.0,0.3061797618865967,0.9540067911148071,0.05266287922859192
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,35,2,0.5444539908730849,adaptllm_food,1,0.0,0.22971642017364502,0.9437159895896912,0.2636970281600952
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,35,3,0.43639390212759266,adaptllm_food,1,0.0,0.23206405341625214,0.9588079452514648,0.3154684007167816
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,35,4,0.4150646948596595,adaptllm_food,1,0.0,0.18297754228115082,0.9603738784790039,0.27593404054641724
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,35,5,0.36556592546293487,adaptllm_food,1,0.0,0.25020721554756165,0.969257652759552,0.2613697052001953
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,35,6,0.35688413635235533,adaptllm_food,1,0.0,0.2564077079296112,0.9775686860084534,0.2594056725502014
+gaussian_noise,Gaussian Noise,adaptllm_food,Food,35,7,0.3911504469897601,adaptllm_food,1,0.0,0.37955453991889954,0.9863576292991638,0.21523191034793854
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,4,0,0.17829026020883573,adaptllm_biomed,1,0.05,0.14022918045520782,0.2536989748477936,0.9120596647262573
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,4,1,0.17475155427555292,adaptllm_biomed,1,0.0,0.12075108289718628,0.20650753378868103,0.9454938173294067
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,4,2,0.15908757571622065,adaptllm_biomed,1,0.1,0.11009208858013153,0.17683106660842896,0.9513505697250366
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,4,3,0.15080362232535846,adaptllm_biomed,1,0.0,0.10348008573055267,0.16336578130722046,0.9545189142227173
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,4,4,0.13358961104702383,adaptllm_biomed,1,0.0,0.11092796921730042,0.1827123612165451,0.9364863634109497
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,4,5,0.12514367976721333,adaptllm_biomed,1,0.0,0.09226739406585693,0.19192899763584137,0.9378437995910645
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,4,6,0.12294737212622288,adaptllm_biomed,1,0.0,0.08455692231655121,0.19415631890296936,0.9405214190483093
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,4,7,0.12292381258848181,adaptllm_biomed,1,0.0,0.07584221661090851,0.20583337545394897,0.9453301429748535
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,8,0,0.2160099769695538,adaptllm_biomed,1,0.0,0.1754646748304367,0.11348839104175568,0.8680716156959534
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,8,1,0.22990464258519488,adaptllm_biomed,1,0.05,0.13180463016033173,0.09225840866565704,0.9227371215820312
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,8,2,0.22104534758108466,adaptllm_biomed,1,0.05,0.011281987652182579,0.07266651839017868,0.9500987529754639
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,8,3,0.196413545924665,adaptllm_biomed,1,0.15,0.09000792354345322,0.04807520657777786,0.942462682723999
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,8,4,0.1731439539234355,adaptllm_biomed,1,0.0,0.08002419024705887,0.08929475396871567,0.892869770526886
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,8,5,0.15208608117874445,adaptllm_biomed,1,0.0,0.09152942150831223,0.12702661752700806,0.8905017375946045
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,8,6,0.14412712296415642,adaptllm_biomed,1,0.0,0.09520860016345978,0.1366805136203766,0.8939833045005798
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,8,7,0.14069179282215533,adaptllm_biomed,1,0.0,0.0803465023636818,0.1340029239654541,0.9045734405517578
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,13,0,0.22524897676517291,adaptllm_biomed,1,0.0,0.06805556267499924,0.2808476984500885,0.8198409676551819
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,13,1,0.2844601489487491,adaptllm_biomed,1,0.0,-0.007471144199371338,0.14268642663955688,0.8518354892730713
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,13,2,0.21695687483887266,adaptllm_biomed,1,0.0,0.014552387408912182,0.2556912899017334,0.8921129107475281
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,13,3,0.19914293342206182,adaptllm_biomed,1,0.05,0.029086362570524216,0.21000444889068604,0.8128744959831238
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,13,4,0.21810087977194265,adaptllm_biomed,1,0.05,0.12809857726097107,0.2216225266456604,0.7333600521087646
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,13,5,0.19255966483919765,adaptllm_biomed,1,0.0,0.1604316383600235,0.22845767438411713,0.7368857264518738
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,13,6,0.17920768043991625,adaptllm_biomed,1,0.05,0.17506778240203857,0.24919933080673218,0.7871191501617432
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,13,7,0.16955497626485258,adaptllm_biomed,1,0.0,0.13050496578216553,0.2518201470375061,0.8224595785140991
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,17,0,0.2821352345172147,adaptllm_biomed,1,0.0,0.11924436688423157,0.24076677858829498,0.8687280416488647
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,17,1,0.2831148796964375,adaptllm_biomed,1,0.05,0.09098394960165024,0.15226872265338898,0.813389778137207
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,17,2,0.240948456295325,adaptllm_biomed,1,0.05,0.1660405695438385,0.30626675486564636,0.8808034062385559
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,17,3,0.22180423179973252,adaptllm_biomed,1,0.05,0.17362284660339355,0.30000463128089905,0.8343138098716736
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,17,4,0.23531604357393393,adaptllm_biomed,1,0.1,0.1736622154712677,0.30432021617889404,0.7614659070968628
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,17,5,0.21112950013648893,adaptllm_biomed,1,0.05,0.20297406613826752,0.31706148386001587,0.7895873188972473
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,17,6,0.20144899673093628,adaptllm_biomed,1,0.0,0.2275710105895996,0.33030757308006287,0.8232185244560242
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,17,7,0.19230102063637938,adaptllm_biomed,1,0.0,0.20135776698589325,0.3234929144382477,0.8414956331253052
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,21,0,0.3742784054208075,adaptllm_biomed,1,0.0,0.14202147722244263,0.10838036239147186,0.8542748689651489
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,21,1,0.3074268928833588,adaptllm_biomed,1,0.0,0.09190163761377335,0.11052454262971878,0.7922155857086182
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,21,2,0.27756650445019165,adaptllm_biomed,1,0.0,0.12404495477676392,0.18201091885566711,0.8177338242530823
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,21,3,0.2556086360019256,adaptllm_biomed,1,0.0,0.15601399540901184,0.21581903100013733,0.7460476160049438
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,21,4,0.25995737384100226,adaptllm_biomed,1,0.05,0.15965797007083893,0.2645243704319,0.7200627326965332
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,21,5,0.22012346928201654,adaptllm_biomed,1,0.05,0.2011348456144333,0.29300644993782043,0.7331286668777466
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,21,6,0.2070050307138127,adaptllm_biomed,1,0.05,0.234739750623703,0.310449481010437,0.7726704478263855
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,21,7,0.1998013345242995,adaptllm_biomed,1,0.0,0.2065884917974472,0.30229121446609497,0.7887275218963623
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,26,0,0.3977182553276633,adaptllm_biomed,1,0.05,0.028804119676351547,0.022130891680717468,0.8720434904098511
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,26,1,0.3124114056930677,adaptllm_biomed,1,0.0,0.031965989619493484,0.05677653104066849,0.7705458402633667
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,26,2,0.26844788996890334,adaptllm_biomed,1,0.0,0.022917533293366432,0.13518230617046356,0.7696666717529297
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,26,3,0.2470999544534881,adaptllm_biomed,1,0.0,0.0730295181274414,0.1876116842031479,0.6998597979545593
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,26,4,0.24632495417073963,adaptllm_biomed,1,0.05,0.10727089643478394,0.21749410033226013,0.6861968636512756
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,26,5,0.2041084638620055,adaptllm_biomed,1,0.05,0.1238468736410141,0.25537458062171936,0.6994072794914246
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,26,6,0.19035041619776427,adaptllm_biomed,1,0.05,0.1328553855419159,0.25013309717178345,0.7222641110420227
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,26,7,0.17937958233780762,adaptllm_biomed,1,0.0,0.13865989446640015,0.22076430916786194,0.7280734777450562
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,30,0,0.38840910607604534,adaptllm_biomed,1,0.25,-0.0823381096124649,0.06879601627588272,0.8040603995323181
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,30,1,0.3330750552050452,adaptllm_biomed,1,0.05,-0.0948839783668518,0.04779944196343422,0.710064709186554
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,30,2,0.3009347591541465,adaptllm_biomed,1,0.2,0.06820893287658691,0.1965157389640808,0.6253020763397217
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,30,3,0.3067303056394587,adaptllm_biomed,1,0.25,0.15001268684864044,0.2331186830997467,0.5704948306083679
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,30,4,0.2857701045469769,adaptllm_biomed,1,0.25,0.17122912406921387,0.2143094837665558,0.5644825100898743
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,30,5,0.24112263921178287,adaptllm_biomed,1,0.25,0.18052442371845245,0.24409037828445435,0.5902925729751587
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,30,6,0.2153187779435872,adaptllm_biomed,1,0.2,0.18943621218204498,0.2585471570491791,0.630869448184967
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,30,7,0.18928871554906865,adaptllm_biomed,1,0.15,0.21921895444393158,0.27675285935401917,0.659889280796051
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,35,0,0.5360732891768148,adaptllm_biomed,1,0.2,0.07761777937412262,0.11256254464387894,0.7711130976676941
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,35,1,0.40934909759962584,adaptllm_biomed,1,0.05,0.08559036254882812,0.11893802881240845,0.7505044937133789
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,35,2,0.3974734055075295,adaptllm_biomed,1,0.0,0.1826843023300171,0.14683707058429718,0.678307294845581
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,35,3,0.448320357329681,adaptllm_biomed,1,0.05,0.20988789200782776,0.31888413429260254,0.5749214887619019
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,35,4,0.43068661164654565,adaptllm_biomed,1,0.0,0.25426504015922546,0.31991568207740784,0.6427914500236511
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,35,5,0.39434602506549893,adaptllm_biomed,1,0.0,0.23640310764312744,0.33440616726875305,0.7130879759788513
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,35,6,0.3743519334776174,adaptllm_biomed,1,0.0,0.2317727506160736,0.3331424593925476,0.7805628776550293
+gaussian_noise,Gaussian Noise,adaptllm_biomed,Biomed,35,7,0.36149555371519654,adaptllm_biomed,1,0.0,0.2910701036453247,0.337491899728775,0.8148338198661804

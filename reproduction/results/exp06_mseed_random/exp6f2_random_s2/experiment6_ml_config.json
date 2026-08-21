@@ -1,0 +1,42 @@
+{
+  "mode": "multi_layer_f2",
+  "domain": "adaptllm_biomed",
+  "layers": [
+    4,
+    8,
+    13,
+    17,
+    21,
+    26,
+    30,
+    35
+  ],
+  "per_layer_best_position": {
+    "4": 0,
+    "8": 1,
+    "13": 1,
+    "17": 0,
+    "21": 0,
+    "26": 0,
+    "30": 0,
+    "35": 0
+  },
+  "alphas": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2
+  ],
+  "variants": [
+    "remove_random",
+    "remove_wrong_domain_mean"
+  ],
+  "benchmarks": [
+    "MMStar"
+  ],
+  "trace_source": "exp3mm_gaussian",
+  "max_items": 600
+}

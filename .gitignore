@@ -1,0 +1,18 @@
+# byte-compiled / caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# model / HF caches
+.cache/
+hf_cache/
+
+# artifacts produced at runtime
+*.pt
+trace.pt
+
+# environments
+.venv/
